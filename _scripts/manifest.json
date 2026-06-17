@@ -1,0 +1,717 @@
+{
+  "_meta": {
+    "repo": "claude-anthropic-canonical-archive",
+    "description": "Arsip kanonik terstruktur dokumentasi & blog resmi ekosistem Claude & Anthropic",
+    "language_policy": "Ringkasan Bahasa Indonesia; kutipan asli tetap Bahasa Inggris",
+    "doctrine": "PUBLIC-SAFE: file .zip skill & file token/kredensial DIKECUALIKAN.",
+    "generated": "2026-06-17",
+    "total_articles": 86
+  },
+  "excluded": {
+    "hrmss.agntt.q.q,q1q.txt": "Berisi HF token / kredensial — DIKECUALIKAN demi keamanan",
+    "dff.gnspark.officiallyy.gnsparkk.q.q.q.w .w.txt": "Index daftar file upload (bukan artikel) — referensi internal",
+    "buultt.boot.sh.builtt.mvp.q.q.,.txt": "Listing bundle/boot internal SparkMind — dikecualikan",
+    "*.zip": "Bundle skill internal — dikecualikan dari arsip publik"
+  },
+  "categories": {
+    "01-agent-fundamentals": "Fundamental Agen AI & Pola Arsitektur",
+    "02-claude-code": "Claude Code (Agentic Coding)",
+    "03-skills": "Agent Skills",
+    "04-mcp": "Model Context Protocol (MCP) & Connectors",
+    "05-context-memory": "Context, Memory & Prompt Caching",
+    "06-managed-agents": "Claude Managed Agents",
+    "07-platform-api": "Claude Developer Platform & API",
+    "08-enterprise-security-legal": "Enterprise, Security & Legal",
+    "09-cowork-productivity": "Claude Cowork & Produktivitas"
+  },
+  "entries": [
+    {
+      "slug": "what-is-model-context-protocol",
+      "cat": "01-agent-fundamentals",
+      "title": "What is Model Context Protocol? Connect AI to your world",
+      "date": "2025-10-31",
+      "source": "https://www.anthropic.com/news/what-is-model-context-protocol",
+      "type": "Blog (claude.com / anthropic.com/news)"
+    },
+    {
+      "slug": "building-multi-agent-systems",
+      "cat": "01-agent-fundamentals",
+      "title": "Building multi-agent systems: When and how to use them",
+      "date": "2026-01-23",
+      "source": "https://www.anthropic.com/news/building-multi-agent-systems",
+      "type": "Blog (claude.com / anthropic.com/news)"
+    },
+    {
+      "slug": "common-workflow-patterns-for-ai-agents",
+      "cat": "01-agent-fundamentals",
+      "title": "Common workflow patterns for AI agents—and when to use them",
+      "date": "2026-03-05",
+      "source": "https://www.anthropic.com/news/common-workflow-patterns-for-ai-agents",
+      "type": "Blog (claude.com / anthropic.com/news)"
+    },
+    {
+      "slug": "multi-agent-coordination-patterns",
+      "cat": "01-agent-fundamentals",
+      "title": "Multi-agent coordination patterns: Five approaches and when to use them",
+      "date": "2026-04-10",
+      "source": "https://www.anthropic.com/news/multi-agent-coordination-patterns",
+      "type": "Blog (claude.com / anthropic.com/news)"
+    },
+    {
+      "slug": "building-agents-that-reach-production-systems-with-mcp",
+      "cat": "01-agent-fundamentals",
+      "title": "Building agents that reach production systems with MCP",
+      "date": "2026-04-22",
+      "source": "https://www.anthropic.com/news/building-agents-that-reach-production-systems-with-mcp",
+      "type": "Blog (claude.com / anthropic.com/news)"
+    },
+    {
+      "slug": "how-anthropic-teams-use-claude-code",
+      "cat": "02-claude-code",
+      "title": "How Anthropic teams use Claude Code",
+      "date": "2025-07-24",
+      "source": "https://www.anthropic.com/news/how-anthropic-teams-use-claude-code",
+      "type": "Blog (claude.com / anthropic.com/news)"
+    },
+    {
+      "slug": "beyond-permission-prompts",
+      "cat": "02-claude-code",
+      "title": "Beyond permission prompts: making Claude Code more secure and autonomous",
+      "date": "2025-10-08",
+      "source": "https://www.anthropic.com/news/beyond-permission-prompts",
+      "type": "Blog (claude.com / anthropic.com/news)"
+    },
+    {
+      "slug": "scale-agentic-coding-across-engineering-org",
+      "cat": "02-claude-code",
+      "title": "How to scale agentic coding across your engineering organization",
+      "date": "2025-10-15",
+      "source": "https://www.anthropic.com/news/scaling-agentic-coding",
+      "type": "Blog (claude.com / anthropic.com/news)"
+    },
+    {
+      "slug": "claude-code-on-the-web",
+      "cat": "02-claude-code",
+      "title": "Claude Code on the web",
+      "date": "2025-10-20",
+      "source": "https://www.anthropic.com/news/claude-code-on-the-web",
+      "type": "Blog (claude.com / anthropic.com/news)"
+    },
+    {
+      "slug": "introduction-to-agentic-coding",
+      "cat": "02-claude-code",
+      "title": "Introduction to agentic coding",
+      "date": "2025-10-30",
+      "source": "https://www.anthropic.com/news/introduction-to-agentic-coding",
+      "type": "Blog (claude.com / anthropic.com/news)"
+    },
+    {
+      "slug": "best-practices-for-prompt-engineering",
+      "cat": "02-claude-code",
+      "title": "Best practices for prompt engineering",
+      "date": "2025-11-10",
+      "source": "https://www.anthropic.com/news/prompt-engineering-best-practices",
+      "type": "Blog (claude.com / anthropic.com/news)"
+    },
+    {
+      "slug": "three-yc-startups-built-with-claude-code",
+      "cat": "02-claude-code",
+      "title": "How three YC startups built their companies with Claude Code",
+      "date": "2025-11-17",
+      "source": "https://www.anthropic.com/news/yc-startups-claude-code",
+      "type": "Blog (claude.com / anthropic.com/news)"
+    },
+    {
+      "slug": "using-claude-md-files",
+      "cat": "02-claude-code",
+      "title": "Using CLAUDE.md files: Customizing Claude Code for your codebase",
+      "date": "2025-11-25",
+      "source": "https://www.anthropic.com/news/using-claude-md-files",
+      "type": "Blog (claude.com / anthropic.com/news)"
+    },
+    {
+      "slug": "product-management-on-the-ai-exponential",
+      "cat": "02-claude-code",
+      "title": "Product management on the AI exponential",
+      "date": "2026-03-19",
+      "source": "https://www.anthropic.com/news/product-management-on-the-ai-exponential",
+      "type": "Blog (claude.com / anthropic.com/news)"
+    },
+    {
+      "slug": "auto-mode-for-claude-code",
+      "cat": "02-claude-code",
+      "title": "Auto mode for Claude Code",
+      "date": "2026-03-24",
+      "source": "https://www.anthropic.com/news/auto-mode-for-claude-code",
+      "type": "Blog (claude.com / anthropic.com/news)"
+    },
+    {
+      "slug": "introducing-routines-in-claude-code",
+      "cat": "02-claude-code",
+      "title": "Introducing routines in Claude Code",
+      "date": "2026-04-14",
+      "source": "https://www.anthropic.com/news/routines-in-claude-code",
+      "type": "Blog (claude.com / anthropic.com/news)"
+    },
+    {
+      "slug": "claude-code-session-management-1m-context",
+      "cat": "02-claude-code",
+      "title": "Using Claude Code: session management and 1M context",
+      "date": "2026-04-15",
+      "source": "https://www.anthropic.com/news/claude-code-session-management",
+      "type": "Blog (claude.com / anthropic.com/news)"
+    },
+    {
+      "slug": "best-practices-claude-opus-4-7-with-claude-code",
+      "cat": "02-claude-code",
+      "title": "Best practices for using Claude Opus 4.7 with Claude Code",
+      "date": "2026-04-16",
+      "source": "https://www.anthropic.com/news/best-practices-opus-4-7",
+      "type": "Blog (claude.com / anthropic.com/news)"
+    },
+    {
+      "slug": "lessons-prompt-caching-is-everything",
+      "cat": "02-claude-code",
+      "title": "Lessons from building Claude Code: Prompt caching is everything",
+      "date": "2026-04-30",
+      "source": "https://www.anthropic.com/news/prompt-caching-is-everything",
+      "type": "Blog (claude.com / anthropic.com/news)"
+    },
+    {
+      "slug": "introducing-dynamic-workflows-in-claude-code",
+      "cat": "02-claude-code",
+      "title": "Introducing dynamic workflows in Claude Code",
+      "date": "2026-05-28",
+      "source": "https://www.anthropic.com/news/dynamic-workflows-in-claude-code",
+      "type": "Blog (claude.com / anthropic.com/news)"
+    },
+    {
+      "slug": "a-harness-for-every-task-dynamic-workflows",
+      "cat": "02-claude-code",
+      "title": "A harness for every task: dynamic workflows in Claude Code",
+      "date": "2026-06-02",
+      "source": "https://www.anthropic.com/news/a-harness-for-every-task",
+      "type": "Blog (claude.com / anthropic.com/news)"
+    },
+    {
+      "slug": "running-an-ai-native-engineering-org",
+      "cat": "02-claude-code",
+      "title": "Running an AI-native engineering org",
+      "date": "2026-06-03",
+      "source": "https://www.anthropic.com/news/running-an-ai-native-engineering-org",
+      "type": "Blog (claude.com / anthropic.com/news)"
+    },
+    {
+      "slug": "how-one-seller-rebuilt-team-workflows",
+      "cat": "02-claude-code",
+      "title": "How one Anthropic seller rebuilt his team's workflows with Claude Code",
+      "date": "2026-06-05",
+      "source": "https://www.anthropic.com/news/seller-rebuilt-workflows",
+      "type": "Blog (claude.com / anthropic.com/news)"
+    },
+    {
+      "slug": "automate-work-with-routines",
+      "cat": "02-claude-code",
+      "title": "Automate work with routines (Docs)",
+      "date": "",
+      "source": "https://docs.anthropic.com/en/docs/claude-code/routines",
+      "type": "Dokumentasi (docs.anthropic.com)"
+    },
+    {
+      "slug": "choose-a-permission-mode",
+      "cat": "02-claude-code",
+      "title": "Choose a permission mode (Docs)",
+      "date": "",
+      "source": "https://docs.anthropic.com/en/docs/claude-code/permissions",
+      "type": "Dokumentasi (docs.anthropic.com)"
+    },
+    {
+      "slug": "claude-code-overview-docs",
+      "cat": "02-claude-code",
+      "title": "Claude Code Overview (Docs)",
+      "date": "",
+      "source": "https://docs.anthropic.com/en/docs/claude-code/overview",
+      "type": "Dokumentasi (docs.anthropic.com)"
+    },
+    {
+      "slug": "configure-sandboxed-bash-tool",
+      "cat": "02-claude-code",
+      "title": "Configure the sandboxed Bash tool (Docs)",
+      "date": "",
+      "source": "https://docs.anthropic.com/en/docs/claude-code/sandboxing",
+      "type": "Dokumentasi (docs.anthropic.com)"
+    },
+    {
+      "slug": "create-custom-subagents",
+      "cat": "02-claude-code",
+      "title": "Create custom subagents (Docs)",
+      "date": "",
+      "source": "https://docs.anthropic.com/en/docs/claude-code/sub-agents",
+      "type": "Dokumentasi (docs.anthropic.com)"
+    },
+    {
+      "slug": "eliminate-prompts-with-auto-mode",
+      "cat": "02-claude-code",
+      "title": "Eliminate prompts with auto mode (Docs: permission mode)",
+      "date": "",
+      "source": "https://docs.anthropic.com/en/docs/claude-code/permissions",
+      "type": "Dokumentasi (docs.anthropic.com)"
+    },
+    {
+      "slug": "orchestrate-subagents-at-scale-dynamic-workflows",
+      "cat": "02-claude-code",
+      "title": "Orchestrate subagents at scale with dynamic workflows (Docs)",
+      "date": "",
+      "source": "https://docs.anthropic.com/en/docs/claude-code/dynamic-workflows",
+      "type": "Dokumentasi (docs.anthropic.com)"
+    },
+    {
+      "slug": "introduction-to-claude-skills",
+      "cat": "03-skills",
+      "title": "Introduction to Claude Skills (Cookbook)",
+      "date": "2025-10-14",
+      "source": "https://github.com/anthropics/claude-cookbooks",
+      "type": "Cookbook (anthropic.com / GitHub)"
+    },
+    {
+      "slug": "improving-frontend-design-through-skills",
+      "cat": "03-skills",
+      "title": "Improving frontend design through Skills",
+      "date": "2025-11-12",
+      "source": "https://www.anthropic.com/news/improving-frontend-design-through-skills",
+      "type": "Blog (claude.com / anthropic.com/news)"
+    },
+    {
+      "slug": "skills-explained-vs-prompts-projects-mcp-subagents",
+      "cat": "03-skills",
+      "title": "Skills explained: How Skills compares to prompts, Projects, MCP, and subagents",
+      "date": "2025-11-13",
+      "source": "https://www.anthropic.com/news/skills-explained",
+      "type": "Blog (claude.com / anthropic.com/news)"
+    },
+    {
+      "slug": "how-to-create-skills-key-steps",
+      "cat": "03-skills",
+      "title": "How to create Skills: Key steps, limitations, and examples",
+      "date": "2025-11-19",
+      "source": "https://www.anthropic.com/news/how-to-create-skills",
+      "type": "Blog (claude.com / anthropic.com/news)"
+    },
+    {
+      "slug": "skills-for-organizations-partners-ecosystem",
+      "cat": "03-skills",
+      "title": "Skills for organizations, partners, the ecosystem",
+      "date": "2025-12-18",
+      "source": "https://www.anthropic.com/news/skills-for-organizations",
+      "type": "Blog (claude.com / anthropic.com/news)"
+    },
+    {
+      "slug": "building-agents-with-skills",
+      "cat": "03-skills",
+      "title": "Building agents with Skills: Equipping agents for specialized work",
+      "date": "2026-01-22",
+      "source": "https://www.anthropic.com/news/building-agents-with-skills",
+      "type": "Blog (claude.com / anthropic.com/news)"
+    },
+    {
+      "slug": "complete-guide-to-building-skills",
+      "cat": "03-skills",
+      "title": "A complete guide to building skills for Claude",
+      "date": "2026-01-29",
+      "source": "https://www.anthropic.com/news/complete-guide-to-building-skills",
+      "type": "Blog (claude.com / anthropic.com/news)"
+    },
+    {
+      "slug": "improving-skill-creator",
+      "cat": "03-skills",
+      "title": "Improving skill-creator: Test, measure, and refine Agent Skills",
+      "date": "2026-03-03",
+      "source": "https://www.anthropic.com/news/improving-skill-creator",
+      "type": "Blog (claude.com / anthropic.com/news)"
+    },
+    {
+      "slug": "lessons-from-building-claude-code-how-we-use-skills",
+      "cat": "03-skills",
+      "title": "Lessons from building Claude Code: How we use skills",
+      "date": "2026-06-03",
+      "source": "https://www.anthropic.com/news/how-we-use-skills",
+      "type": "Blog (claude.com / anthropic.com/news)"
+    },
+    {
+      "slug": "agent-skills-overview",
+      "cat": "03-skills",
+      "title": "Agent Skills Overview (Docs)",
+      "date": "",
+      "source": "https://docs.anthropic.com/en/docs/agents-and-tools/agent-skills/overview",
+      "type": "Dokumentasi (docs.anthropic.com)"
+    },
+    {
+      "slug": "extend-claude-with-skills",
+      "cat": "03-skills",
+      "title": "Extend Claude with skills (Docs)",
+      "date": "",
+      "source": "https://docs.anthropic.com/en/docs/claude-code/skills",
+      "type": "Dokumentasi (docs.anthropic.com)"
+    },
+    {
+      "slug": "observability-for-developers-building-connectors",
+      "cat": "04-mcp",
+      "title": "Observability for developers building connectors",
+      "date": "2026-06-08",
+      "source": "https://www.anthropic.com/news/connector-observability",
+      "type": "Blog (claude.com / anthropic.com/news)"
+    },
+    {
+      "slug": "build-an-mcp-server",
+      "cat": "04-mcp",
+      "title": "Build an MCP server (Docs)",
+      "date": "",
+      "source": "https://modelcontextprotocol.io/quickstart/server",
+      "type": "Dokumentasi (docs.anthropic.com)"
+    },
+    {
+      "slug": "mcp-tunnels-docs",
+      "cat": "04-mcp",
+      "title": "MCP tunnels (Docs)",
+      "date": "",
+      "source": "https://docs.anthropic.com/en/docs/agents-and-tools/mcp-tunnels",
+      "type": "Dokumentasi (docs.anthropic.com)"
+    },
+    {
+      "slug": "submitting-to-the-connectors-directory",
+      "cat": "04-mcp",
+      "title": "Submitting to the Connectors Directory (Docs)",
+      "date": "",
+      "source": "https://docs.anthropic.com/en/docs/connectors-directory",
+      "type": "Dokumentasi (docs.anthropic.com)"
+    },
+    {
+      "slug": "what-is-the-model-context-protocol-docs",
+      "cat": "04-mcp",
+      "title": "What is the Model Context Protocol (MCP)? (Docs)",
+      "date": "",
+      "source": "https://modelcontextprotocol.io/introduction",
+      "type": "Dokumentasi (docs.anthropic.com)"
+    },
+    {
+      "slug": "long-context-prompting-for-claude-2-1",
+      "cat": "05-context-memory",
+      "title": "Long context prompting for Claude 2.1",
+      "date": "2023-12-06",
+      "source": "https://www.anthropic.com/news/claude-2-1-prompting",
+      "type": "Blog (claude.com / anthropic.com/news)"
+    },
+    {
+      "slug": "memory-and-context-management-with-sonnet",
+      "cat": "05-context-memory",
+      "title": "Memory & context management with Claude Sonnet 4.6 (Cookbook)",
+      "date": "2025-05-22",
+      "source": "https://github.com/anthropics/claude-cookbooks",
+      "type": "Cookbook (anthropic.com / GitHub)"
+    },
+    {
+      "slug": "prompt-caching-with-claude",
+      "cat": "05-context-memory",
+      "title": "Prompt caching with Claude",
+      "date": "2025-08-14",
+      "source": "https://www.anthropic.com/news/prompt-caching",
+      "type": "Blog (claude.com / anthropic.com/news)"
+    },
+    {
+      "slug": "managing-context-on-the-claude-platform",
+      "cat": "05-context-memory",
+      "title": "Managing context on the Claude Developer Platform",
+      "date": "2025-09-29",
+      "source": "https://www.anthropic.com/news/managing-context-claude-platform",
+      "type": "Blog (claude.com / anthropic.com/news)"
+    },
+    {
+      "slug": "context-editing-docs",
+      "cat": "05-context-memory",
+      "title": "Context editing (Docs)",
+      "date": "",
+      "source": "https://docs.anthropic.com/en/docs/build-with-claude/context-editing",
+      "type": "Dokumentasi (docs.anthropic.com)"
+    },
+    {
+      "slug": "prompt-caching-docs",
+      "cat": "05-context-memory",
+      "title": "Prompt caching (Docs)",
+      "date": "",
+      "source": "https://docs.anthropic.com/en/docs/build-with-claude/prompt-caching",
+      "type": "Dokumentasi (docs.anthropic.com)"
+    },
+    {
+      "slug": "claude-managed-agents-10x-faster",
+      "cat": "06-managed-agents",
+      "title": "Claude Managed Agents: get to production 10x faster",
+      "date": "2026-04-08",
+      "source": "https://www.anthropic.com/news/claude-managed-agents",
+      "type": "Blog (claude.com / anthropic.com/news)"
+    },
+    {
+      "slug": "built-in-memory-for-managed-agents",
+      "cat": "06-managed-agents",
+      "title": "Built-in memory for Claude Managed Agents",
+      "date": "2026-04-23",
+      "source": "https://www.anthropic.com/news/built-in-memory-managed-agents",
+      "type": "Blog (claude.com / anthropic.com/news)"
+    },
+    {
+      "slug": "managed-agents-dreaming-outcomes-orchestration",
+      "cat": "06-managed-agents",
+      "title": "New in Claude Managed Agents: dreaming, outcomes, and multiagent orchestration",
+      "date": "2026-05-06",
+      "source": "https://www.anthropic.com/news/managed-agents-dreaming",
+      "type": "Blog (claude.com / anthropic.com/news)"
+    },
+    {
+      "slug": "managed-agents-self-hosted-sandboxes-mcp-tunnels",
+      "cat": "06-managed-agents",
+      "title": "New in Claude Managed Agents: self-hosted sandboxes and MCP tunnels",
+      "date": "2026-05-19",
+      "source": "https://www.anthropic.com/news/managed-agents-self-hosted-sandboxes",
+      "type": "Blog (claude.com / anthropic.com/news)"
+    },
+    {
+      "slug": "managed-agents-schedule-and-vaults",
+      "cat": "06-managed-agents",
+      "title": "New in Claude Managed Agents: run agents on a schedule and store environment variables in vaults",
+      "date": "2026-06-09",
+      "source": "https://www.anthropic.com/news/managed-agents-schedule-vaults",
+      "type": "Blog (claude.com / anthropic.com/news)"
+    },
+    {
+      "slug": "claude-managed-agents-overview-docs",
+      "cat": "06-managed-agents",
+      "title": "Claude Managed Agents overview (Docs)",
+      "date": "",
+      "source": "https://docs.anthropic.com/en/docs/managed-agents/overview",
+      "type": "Dokumentasi (docs.anthropic.com)"
+    },
+    {
+      "slug": "generate-better-prompts-in-the-developer-console",
+      "cat": "07-platform-api",
+      "title": "Generate better prompts in the developer console",
+      "date": "2024-05-20",
+      "source": "https://www.anthropic.com/news/prompt-generator",
+      "type": "Blog (claude.com / anthropic.com/news)"
+    },
+    {
+      "slug": "introducing-the-analysis-tool",
+      "cat": "07-platform-api",
+      "title": "Introducing the analysis tool in Claude.ai",
+      "date": "2024-10-24",
+      "source": "https://www.anthropic.com/news/analysis-tool",
+      "type": "Blog (claude.com / anthropic.com/news)"
+    },
+    {
+      "slug": "get-to-production-faster-anthropic-console",
+      "cat": "07-platform-api",
+      "title": "Get to production faster with the upgraded Anthropic Console",
+      "date": "2025-03-06",
+      "source": "https://www.anthropic.com/news/upgraded-anthropic-console",
+      "type": "Blog (claude.com / anthropic.com/news)"
+    },
+    {
+      "slug": "claude-can-now-search-the-web",
+      "cat": "07-platform-api",
+      "title": "Claude can now search the web",
+      "date": "2025-03-20",
+      "source": "https://www.anthropic.com/news/web-search",
+      "type": "Blog (claude.com / anthropic.com/news)"
+    },
+    {
+      "slug": "introducing-web-search-on-the-anthropic-api",
+      "cat": "07-platform-api",
+      "title": "Introducing web search on the Anthropic API",
+      "date": "2025-05-07",
+      "source": "https://www.anthropic.com/news/web-search-api",
+      "type": "Blog (claude.com / anthropic.com/news)"
+    },
+    {
+      "slug": "new-capabilities-for-building-agents-on-the-api",
+      "cat": "07-platform-api",
+      "title": "New capabilities for building agents on the Anthropic API",
+      "date": "2025-05-22",
+      "source": "https://www.anthropic.com/news/agent-capabilities-api",
+      "type": "Blog (claude.com / anthropic.com/news)"
+    },
+    {
+      "slug": "turn-ideas-into-ai-powered-apps",
+      "cat": "07-platform-api",
+      "title": "Turn ideas into interactive AI-powered apps",
+      "date": "2025-06-25",
+      "source": "https://www.anthropic.com/news/claude-powered-artifacts",
+      "type": "Blog (claude.com / anthropic.com/news)"
+    },
+    {
+      "slug": "structured-outputs-on-the-claude-platform",
+      "cat": "07-platform-api",
+      "title": "Structured outputs on the Claude Developer Platform",
+      "date": "2025-11-14",
+      "source": "https://www.anthropic.com/news/structured-outputs",
+      "type": "Blog (claude.com / anthropic.com/news)"
+    },
+    {
+      "slug": "best-practices-for-computer-and-browser-use",
+      "cat": "07-platform-api",
+      "title": "Best practices for computer and browser use with Claude",
+      "date": "2026-05-13",
+      "source": "https://www.anthropic.com/news/computer-browser-use-best-practices",
+      "type": "Blog (claude.com / anthropic.com/news)"
+    },
+    {
+      "slug": "computer-use-tool-docs",
+      "cat": "07-platform-api",
+      "title": "Computer use tool (Docs)",
+      "date": "",
+      "source": "https://docs.anthropic.com/en/docs/build-with-claude/computer-use",
+      "type": "Dokumentasi (docs.anthropic.com)"
+    },
+    {
+      "slug": "configure-sandboxed-tools-docs-dup",
+      "cat": "07-platform-api",
+      "title": "Configure the sandboxed Bash tool (Docs, duplikat)",
+      "date": "",
+      "source": "https://docs.anthropic.com/en/docs/claude-code/sandboxing",
+      "type": "Dokumentasi (docs.anthropic.com)"
+    },
+    {
+      "slug": "web-search-tool-docs",
+      "cat": "07-platform-api",
+      "title": "Web search tool (Docs)",
+      "date": "",
+      "source": "https://docs.anthropic.com/en/docs/build-with-claude/tool-use/web-search-tool",
+      "type": "Dokumentasi (docs.anthropic.com)"
+    },
+    {
+      "slug": "how-enterprises-driving-ai-transformation",
+      "cat": "08-enterprise-security-legal",
+      "title": "How enterprises are driving AI transformation with Claude",
+      "date": "2025-10-01",
+      "source": "https://www.anthropic.com/news/enterprise-ai-transformation",
+      "type": "Blog (claude.com / anthropic.com/news)"
+    },
+    {
+      "slug": "building-ai-agents-for-startups",
+      "cat": "08-enterprise-security-legal",
+      "title": "Building AI agents for startups",
+      "date": "2025-11-03",
+      "source": "https://www.anthropic.com/news/building-ai-agents-startups",
+      "type": "Blog (claude.com / anthropic.com/news)"
+    },
+    {
+      "slug": "how-enterprises-are-building-ai-agents-in-2026",
+      "cat": "08-enterprise-security-legal",
+      "title": "How enterprises are building AI agents in 2026",
+      "date": "2025-12-09",
+      "source": "https://www.anthropic.com/news/enterprises-building-ai-agents-2026",
+      "type": "Blog (claude.com / anthropic.com/news)"
+    },
+    {
+      "slug": "building-ai-agents-for-the-enterprise",
+      "cat": "08-enterprise-security-legal",
+      "title": "Building AI agents for the enterprise",
+      "date": "2026-04-30",
+      "source": "https://www.anthropic.com/news/building-ai-agents-enterprise",
+      "type": "Blog (claude.com / anthropic.com/news)"
+    },
+    {
+      "slug": "claude-for-the-legal-industry",
+      "cat": "08-enterprise-security-legal",
+      "title": "Claude for the legal industry",
+      "date": "2026-05-12",
+      "source": "https://www.anthropic.com/news/claude-legal-industry",
+      "type": "Blog (claude.com / anthropic.com/news)"
+    },
+    {
+      "slug": "founders-playbook-ai-native-startup",
+      "cat": "08-enterprise-security-legal",
+      "title": "The founder's playbook: Building an AI-native startup",
+      "date": "2026-05-14",
+      "source": "https://www.anthropic.com/news/founders-playbook",
+      "type": "Blog (claude.com / anthropic.com/news)"
+    },
+    {
+      "slug": "deploying-claude-across-the-legal-industry",
+      "cat": "08-enterprise-security-legal",
+      "title": "Deploying Claude across the legal industry",
+      "date": "2026-05-15",
+      "source": "https://www.anthropic.com/news/deploying-claude-legal-industry",
+      "type": "Blog (claude.com / anthropic.com/news)"
+    },
+    {
+      "slug": "zero-trust-for-ai-agents",
+      "cat": "08-enterprise-security-legal",
+      "title": "Zero Trust for AI agents",
+      "date": "2026-05-27",
+      "source": "https://www.anthropic.com/news/zero-trust-for-ai-agents",
+      "type": "Blog (claude.com / anthropic.com/news)"
+    },
+    {
+      "slug": "claude-legal-solutions",
+      "cat": "08-enterprise-security-legal",
+      "title": "Claude legal solutions",
+      "date": "",
+      "source": "https://www.anthropic.com/solutions/legal",
+      "type": "Halaman Produk/Solusi"
+    },
+    {
+      "slug": "claude-security-by-anthropic",
+      "cat": "08-enterprise-security-legal",
+      "title": "Claude Security by Anthropic",
+      "date": "",
+      "source": "https://www.anthropic.com/claude-security",
+      "type": "Halaman Produk/Solusi"
+    },
+    {
+      "slug": "claude-and-your-productivity-platforms",
+      "cat": "09-cowork-productivity",
+      "title": "Claude and your productivity platforms",
+      "date": "2025-10-16",
+      "source": "https://www.anthropic.com/news/claude-productivity-platforms",
+      "type": "Blog (claude.com / anthropic.com/news)"
+    },
+    {
+      "slug": "whats-new-claude-thinking-partner",
+      "cat": "09-cowork-productivity",
+      "title": "What's new in Claude: Turning Claude into your thinking partner",
+      "date": "2025-11-20",
+      "source": "https://www.anthropic.com/news/claude-thinking-partner",
+      "type": "Blog (claude.com / anthropic.com/news)"
+    },
+    {
+      "slug": "deploying-agentic-ai-across-enterprise-cowork",
+      "cat": "09-cowork-productivity",
+      "title": "Deploying agentic AI across the enterprise with Claude Cowork",
+      "date": "2026-04-29",
+      "source": "https://www.anthropic.com/news/deploying-agentic-ai-cowork",
+      "type": "Blog (claude.com / anthropic.com/news)"
+    },
+    {
+      "slug": "product-development-in-the-agentic-era",
+      "cat": "09-cowork-productivity",
+      "title": "Product development in the agentic era",
+      "date": "2026-04-29",
+      "source": "https://www.anthropic.com/news/product-development-agentic-era",
+      "type": "Blog (claude.com / anthropic.com/news)"
+    },
+    {
+      "slug": "claude-cowork-product-guide",
+      "cat": "09-cowork-productivity",
+      "title": "The Claude Cowork product guide",
+      "date": "2026-06-05",
+      "source": "https://www.anthropic.com/news/claude-cowork-product-guide",
+      "type": "Blog (claude.com / anthropic.com/news)"
+    },
+    {
+      "slug": "get-started-with-claude-cowork",
+      "cat": "09-cowork-productivity",
+      "title": "Get started with Claude Cowork (Help Center)",
+      "date": "",
+      "source": "https://support.anthropic.com/en/articles/claude-cowork",
+      "type": "Dokumentasi (docs.anthropic.com)"
+    }
+  ]
+}
