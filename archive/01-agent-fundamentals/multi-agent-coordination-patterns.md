@@ -5,7 +5,7 @@
 | Kategori | Fundamental Agen AI & Pola Arsitektur |
 | Jenis Sumber | Blog (claude.com / anthropic.com/news) |
 | Tanggal Publikasi | 2026-04-10 |
-| Sumber (Source) | <https://www.anthropic.com/news/multi-agent-coordination-patterns> |
+| Sumber (Source) | <https://claude.com/blog/multi-agent-coordination-patterns> |
 | File Mentah | `_raw/multi-agent-coordination-patterns.txt` |
 
 ## Ringkasan (Bahasa Indonesia)
@@ -29,4 +29,6 @@ Lanjutan artikel sebelumnya — untuk tim yang sudah memutuskan memakai multi-ag
 > > Orchestrator-subagent, for clear task decomposition with bounded subtasks
 
 ---
-*Sumber resmi: <https://www.anthropic.com/news/multi-agent-coordination-patterns>*
+*Sumber resmi: <https://claude.com/blog/multi-agent-coordination-patterns>*
+
+<!-- Link diperbarui 2026-06-18: migrasi www.anthropic.com → claude.com (URL lama 404, diganti ke URL resmi hidup). -->

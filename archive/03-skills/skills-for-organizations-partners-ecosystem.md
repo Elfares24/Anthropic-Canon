@@ -5,7 +5,7 @@
 | Kategori | Agent Skills |
 | Jenis Sumber | Blog (claude.com / anthropic.com/news) |
 | Tanggal Publikasi | 2025-12-18 |
-| Sumber (Source) | <https://www.anthropic.com/news/skills-for-organizations> |
+| Sumber (Source) | <https://claude.com/blog/organization-skills-and-directory> |
 | File Mentah | `_raw/skills-for-organizations-partners-ecosystem.txt` |
 
 ## Ringkasan (Bahasa Indonesia)
@@ -21,4 +21,6 @@ Membuat skills lebih mudah di-deploy, ditemukan, dan dibangun: manajemen organiz
 > > Creating skills is now simpler. Describe what you want and Claude helps build it, or write instructions directly. For complex workflows, upload skill folders or use the skill-creator. Claude can also help you edit existing skills, and new previews show full contents so you can understand exactly what a skill does before enabling it.
 
 ---
-*Sumber resmi: <https://www.anthropic.com/news/skills-for-organizations>*
+*Sumber resmi: <https://claude.com/blog/organization-skills-and-directory>*
+
+<!-- Link diperbarui 2026-06-18: migrasi www.anthropic.com → claude.com (URL lama 404, diganti ke URL resmi hidup). -->

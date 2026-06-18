@@ -5,7 +5,7 @@
 | Kategori | Enterprise, Security & Legal |
 | Jenis Sumber | Blog (claude.com / anthropic.com/news) |
 | Tanggal Publikasi | 2026-05-12 |
-| Sumber (Source) | <https://www.anthropic.com/news/claude-legal-industry> |
+| Sumber (Source) | <https://claude.com/blog/claude-for-the-legal-industry> |
 | File Mentah | `_raw/claude-for-the-legal-industry.txt` |
 
 ## Ringkasan (Bahasa Indonesia)
@@ -21,4 +21,6 @@ Merilis **20+ MCP connector baru** yang menghubungkan Claude ke software yang di
 > > Legal work runs on a specific technology stack: contract lifecycle systems, research platforms, document management, e-discovery, data rooms, firm-specific precedents, and much more. Claude now connects to all of it through several key building blocks. First, MCP connectors bring your legal work (the documents, communications, and records tied to specific matters) into Claude. Secondly, practice-area plugins package the tasks that lawyers run most often. And finally, because both are built on open protocols, firms and in-house teams can customize Claude to match the way they actually practice.
 
 ---
-*Sumber resmi: <https://www.anthropic.com/news/claude-legal-industry>*
+*Sumber resmi: <https://claude.com/blog/claude-for-the-legal-industry>*
+
+<!-- Link diperbarui 2026-06-18: migrasi www.anthropic.com → claude.com (URL lama 404, diganti ke URL resmi hidup). -->

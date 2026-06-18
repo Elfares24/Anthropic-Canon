@@ -5,7 +5,7 @@
 | Kategori | Agent Skills |
 | Jenis Sumber | Blog (claude.com / anthropic.com/news) |
 | Tanggal Publikasi | 2026-01-29 |
-| Sumber (Source) | <https://www.anthropic.com/news/complete-guide-to-building-skills> |
+| Sumber (Source) | <https://claude.com/blog/complete-guide-to-building-skills-for-claude> |
 | File Mentah | `_raw/complete-guide-to-building-skills.txt` |
 
 ## Ringkasan (Bahasa Indonesia)
@@ -23,4 +23,6 @@ Panduan lengkap **membangun skills untuk Claude** — mengajari Claude workflow 
 > > We put together this guide to fill that gap. It covers everything from technical requirements and skill structure to testing approaches and common troubleshooting patterns. Whether you're building standalone skills that work with Claude's built-in capabilities or enhancing an MCP integration, you'll find the guidance relevant—with a dedicated section on MCP + Skills for those who want it.
 
 ---
-*Sumber resmi: <https://www.anthropic.com/news/complete-guide-to-building-skills>*
+*Sumber resmi: <https://claude.com/blog/complete-guide-to-building-skills-for-claude>*
+
+<!-- Link diperbarui 2026-06-18: migrasi www.anthropic.com → claude.com (URL lama 404, diganti ke URL resmi hidup). -->

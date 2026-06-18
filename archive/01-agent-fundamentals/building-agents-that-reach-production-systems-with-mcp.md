@@ -5,7 +5,7 @@
 | Kategori | Fundamental Agen AI & Pola Arsitektur |
 | Jenis Sumber | Blog (claude.com / anthropic.com/news) |
 | Tanggal Publikasi | 2026-04-22 |
-| Sumber (Source) | <https://www.anthropic.com/news/building-agents-that-reach-production-systems-with-mcp> |
+| Sumber (Source) | <https://claude.com/blog/building-agents-that-reach-production-systems-with-mcp> |
 | File Mentah | `_raw/building-agents-that-reach-production-systems-with-mcp.txt` |
 
 ## Ringkasan (Bahasa Indonesia)
@@ -21,4 +21,6 @@ Membandingkan tiga cara menghubungkan agen ke sistem eksternal: **direct API cal
 > > The agent calls your API directly—either by writing code that issues HTTP requests inside a code-execution sandbox, or through a generic function-calling tool. This is where most teams start, and it works fine for one agent talking to one service, or a small number of integrations that don't need to be reused across agent platforms.
 
 ---
-*Sumber resmi: <https://www.anthropic.com/news/building-agents-that-reach-production-systems-with-mcp>*
+*Sumber resmi: <https://claude.com/blog/building-agents-that-reach-production-systems-with-mcp>*
+
+<!-- Link diperbarui 2026-06-18: migrasi www.anthropic.com → claude.com (URL lama 404, diganti ke URL resmi hidup). -->

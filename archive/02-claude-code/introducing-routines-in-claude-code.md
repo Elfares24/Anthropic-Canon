@@ -5,7 +5,7 @@
 | Kategori | Claude Code (Agentic Coding) |
 | Jenis Sumber | Blog (claude.com / anthropic.com/news) |
 | Tanggal Publikasi | 2026-04-14 |
-| Sumber (Source) | <https://www.anthropic.com/news/routines-in-claude-code> |
+| Sumber (Source) | <https://claude.com/blog/introducing-routines-in-claude-code> |
 | File Mentah | `_raw/introducing-routines-in-claude-code.txt` |
 
 ## Ringkasan (Bahasa Indonesia)
@@ -25,4 +25,6 @@ Memperkenalkan **routines** di Claude Code (research preview) — otomasi yang d
 > > Every night at 2am: pull the top bug from Linear, attempt a fix, and open a draft PR.
 
 ---
-*Sumber resmi: <https://www.anthropic.com/news/routines-in-claude-code>*
+*Sumber resmi: <https://claude.com/blog/introducing-routines-in-claude-code>*
+
+<!-- Link diperbarui 2026-06-18: migrasi www.anthropic.com → claude.com (URL lama 404, diganti ke URL resmi hidup). -->

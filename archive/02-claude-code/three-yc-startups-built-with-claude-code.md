@@ -5,7 +5,7 @@
 | Kategori | Claude Code (Agentic Coding) |
 | Jenis Sumber | Blog (claude.com / anthropic.com/news) |
 | Tanggal Publikasi | 2025-11-17 |
-| Sumber (Source) | <https://www.anthropic.com/news/yc-startups-claude-code> |
+| Sumber (Source) | <https://claude.com/blog/building-companies-with-claude-code> |
 | File Mentah | `_raw/three-yc-startups-built-with-claude-code.txt` |
 
 ## Ringkasan (Bahasa Indonesia)
@@ -27,4 +27,6 @@ Bagaimana tiga startup Y Combinator membangun perusahaan mereka dengan Claude Co
 > > HumanLayer (F24) built their entire platform and pioneered context engineering practices with Claude Code
 
 ---
-*Sumber resmi: <https://www.anthropic.com/news/yc-startups-claude-code>*
+*Sumber resmi: <https://claude.com/blog/building-companies-with-claude-code>*
+
+<!-- Link diperbarui 2026-06-18: migrasi www.anthropic.com → claude.com (URL lama 404, diganti ke URL resmi hidup). -->

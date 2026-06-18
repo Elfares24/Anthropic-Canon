@@ -5,7 +5,7 @@
 | Kategori | Claude Code (Agentic Coding) |
 | Jenis Sumber | Blog (claude.com / anthropic.com/news) |
 | Tanggal Publikasi | 2026-06-02 |
-| Sumber (Source) | <https://www.anthropic.com/news/a-harness-for-every-task> |
+| Sumber (Source) | <https://claude.com/blog/a-harness-for-every-task-dynamic-workflows-in-claude-code> |
 | File Mentah | `_raw/a-harness-for-every-task-dynamic-workflows.txt` |
 
 ## Ringkasan (Bahasa Indonesia)
@@ -25,4 +25,6 @@ Pendalaman cara kerja **dynamic workflows** — Claude kini bisa menulis dan men
 > > In this article, I’ll cover my initial workflows experiences and learnings so you can best take full advantage. Keep in mind, best practices are still developing: dynamic workflows often use more tokens and are best suited for complex, high value tasks.
 
 ---
-*Sumber resmi: <https://www.anthropic.com/news/a-harness-for-every-task>*
+*Sumber resmi: <https://claude.com/blog/a-harness-for-every-task-dynamic-workflows-in-claude-code>*
+
+<!-- Link diperbarui 2026-06-18: migrasi www.anthropic.com → claude.com (URL lama 404, diganti ke URL resmi hidup). -->

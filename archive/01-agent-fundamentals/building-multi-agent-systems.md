@@ -5,7 +5,7 @@
 | Kategori | Fundamental Agen AI & Pola Arsitektur |
 | Jenis Sumber | Blog (claude.com / anthropic.com/news) |
 | Tanggal Publikasi | 2026-01-23 |
-| Sumber (Source) | <https://www.anthropic.com/news/building-multi-agent-systems> |
+| Sumber (Source) | <https://claude.com/blog/building-multi-agent-systems-when-and-how-to-use-them> |
 | File Mentah | `_raw/building-multi-agent-systems.txt` |
 
 ## Ringkasan (Bahasa Indonesia)
@@ -21,4 +21,6 @@ Membahas **kapan** sistem multi-agen benar-benar dibutuhkan vs kapan satu agen l
 > > Today, multi-agent systems are often applied in situations where a single agent would perform better, though this calculus continues to evolve as models improve. At Anthropic, we’ve seen teams invest months building elaborate multi-agent architectures only to discover that improved prompting on a single agent achieved equivalent results.
 
 ---
-*Sumber resmi: <https://www.anthropic.com/news/building-multi-agent-systems>*
+*Sumber resmi: <https://claude.com/blog/building-multi-agent-systems-when-and-how-to-use-them>*
+
+<!-- Link diperbarui 2026-06-18: migrasi www.anthropic.com → claude.com (URL lama 404, diganti ke URL resmi hidup). -->

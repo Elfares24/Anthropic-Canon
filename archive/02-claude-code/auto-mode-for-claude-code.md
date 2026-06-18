@@ -5,7 +5,7 @@
 | Kategori | Claude Code (Agentic Coding) |
 | Jenis Sumber | Blog (claude.com / anthropic.com/news) |
 | Tanggal Publikasi | 2026-03-24 |
-| Sumber (Source) | <https://www.anthropic.com/news/auto-mode-for-claude-code> |
+| Sumber (Source) | <https://claude.com/blog/auto-mode> |
 | File Mentah | `_raw/auto-mode-for-claude-code.txt` |
 
 ## Ringkasan (Bahasa Indonesia)
@@ -23,4 +23,6 @@ Memperkenalkan **auto mode** — permission mode baru di Claude Code di mana Cla
 > > Auto mode is a middle path that lets you run longer tasks with fewer interruptions while introducing less risk than skipping all permissions. Before each tool call runs, a classifier reviews it to check for potentially destructive actions like mass deleting files, sensitive data exfiltration, or malicious code execution.
 
 ---
-*Sumber resmi: <https://www.anthropic.com/news/auto-mode-for-claude-code>*
+*Sumber resmi: <https://claude.com/blog/auto-mode>*
+
+<!-- Link diperbarui 2026-06-18: migrasi www.anthropic.com → claude.com (URL lama 404, diganti ke URL resmi hidup). -->

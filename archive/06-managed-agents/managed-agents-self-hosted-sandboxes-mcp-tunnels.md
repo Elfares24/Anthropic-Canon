@@ -5,7 +5,7 @@
 | Kategori | Claude Managed Agents |
 | Jenis Sumber | Blog (claude.com / anthropic.com/news) |
 | Tanggal Publikasi | 2026-05-19 |
-| Sumber (Source) | <https://www.anthropic.com/news/managed-agents-self-hosted-sandboxes> |
+| Sumber (Source) | <https://claude.com/blog/claude-managed-agents-updates> |
 | File Mentah | `_raw/managed-agents-self-hosted-sandboxes-mcp-tunnels.txt` |
 
 ## Ringkasan (Bahasa Indonesia)
@@ -27,4 +27,6 @@ Claude Managed Agents kini bisa beroperasi di **sandbox yang Anda kendalikan** d
 > > With self-hosted sandboxes, you keep sensitive files, packages, and services in your own infrastructure or with a managed sandbox provider. The agent loop that handles orchestration, context management, and error recovery stays on Anthropic’s infrastructure, while tool execution moves to your own configured environment.
 
 ---
-*Sumber resmi: <https://www.anthropic.com/news/managed-agents-self-hosted-sandboxes>*
+*Sumber resmi: <https://claude.com/blog/claude-managed-agents-updates>*
+
+<!-- Link diperbarui 2026-06-18: migrasi www.anthropic.com → claude.com (URL lama 404, diganti ke URL resmi hidup). -->

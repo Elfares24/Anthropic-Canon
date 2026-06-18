@@ -5,7 +5,7 @@
 | Kategori | Claude Managed Agents |
 | Jenis Sumber | Blog (claude.com / anthropic.com/news) |
 | Tanggal Publikasi | 2026-04-08 |
-| Sumber (Source) | <https://www.anthropic.com/news/claude-managed-agents> |
+| Sumber (Source) | <https://claude.com/blog/claude-managed-agents> |
 | File Mentah | `_raw/claude-managed-agents-10x-faster.txt` |
 
 ## Ringkasan (Bahasa Indonesia)
@@ -27,4 +27,6 @@ Meluncurkan **Claude Managed Agents** — suite composable API untuk membangun &
 > > Managed Agents handles the complexity. You define your agent's tasks, tools, and guardrails and we run it on our infrastructure. A built-in orchestration harness decides when to call tools, how to manage context, and how to recover from errors.
 
 ---
-*Sumber resmi: <https://www.anthropic.com/news/claude-managed-agents>*
+*Sumber resmi: <https://claude.com/blog/claude-managed-agents>*
+
+<!-- Link diperbarui 2026-06-18: migrasi www.anthropic.com → claude.com (URL lama 404, diganti ke URL resmi hidup). -->

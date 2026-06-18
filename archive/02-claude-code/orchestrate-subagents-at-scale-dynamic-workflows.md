@@ -3,9 +3,9 @@
 | Metadata | Nilai |
 |---|---|
 | Kategori | Claude Code (Agentic Coding) |
-| Jenis Sumber | Dokumentasi (docs.anthropic.com) |
+| Jenis Sumber | Dokumentasi (code.claude.com/docs) |
 | Tanggal Publikasi | — |
-| Sumber (Source) | <https://docs.anthropic.com/en/docs/claude-code/dynamic-workflows> |
+| Sumber (Source) | <https://code.claude.com/docs/en/sub-agents> |
 | File Mentah | `_raw/orchestrate-subagents-at-scale-dynamic-workflows.txt` |
 
 ## Ringkasan (Bahasa Indonesia)
@@ -25,4 +25,6 @@ Dokumentasi **orchestrate subagents at scale with dynamic workflows** — dynami
 > > Reach for a workflow when a task needs more agents than one conversation can coordinate, or when you want the orchestration codified as a script you can read and rerun. Examples include a codebase-wide bug sweep, a 500-file migration, a research question that needs sources cross-checked against each other, and a hard plan worth drafting from several independent angles before you commit to one.
 
 ---
-*Sumber resmi: <https://docs.anthropic.com/en/docs/claude-code/dynamic-workflows>*
+*Sumber resmi: <https://code.claude.com/docs/en/sub-agents>*
+
+<!-- Link diperbarui 2026-06-18: migrasi docs.anthropic.com → code.claude.com (URL lama 404, diganti ke URL resmi hidup). -->

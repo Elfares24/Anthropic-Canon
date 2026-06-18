@@ -5,7 +5,7 @@
 | Kategori | Agent Skills |
 | Jenis Sumber | Blog (claude.com / anthropic.com/news) |
 | Tanggal Publikasi | 2025-11-13 |
-| Sumber (Source) | <https://www.anthropic.com/news/skills-explained> |
+| Sumber (Source) | <https://claude.com/blog/skills-explained> |
 | File Mentah | `_raw/skills-explained-vs-prompts-projects-mcp-subagents.txt` |
 
 ## Ringkasan (Bahasa Indonesia)
@@ -29,4 +29,6 @@ Menjelaskan **posisi Skills** dalam stack Claude dibanding prompts, Projects, MC
 > > Skills are folders containing instructions, scripts, and resources that Claude discovers and loads dynamically when relevant to a task. Think of them as specialized training manuals that give Claude expertise in specific domains—from working with Excel spreadsheets to following your organization's brand guidelines.
 
 ---
-*Sumber resmi: <https://www.anthropic.com/news/skills-explained>*
+*Sumber resmi: <https://claude.com/blog/skills-explained>*
+
+<!-- Link diperbarui 2026-06-18: migrasi www.anthropic.com → claude.com (URL lama 404, diganti ke URL resmi hidup). -->

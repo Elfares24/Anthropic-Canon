@@ -5,7 +5,7 @@
 | Kategori | Enterprise, Security & Legal |
 | Jenis Sumber | Blog (claude.com / anthropic.com/news) |
 | Tanggal Publikasi | 2026-04-30 |
-| Sumber (Source) | <https://www.anthropic.com/news/building-ai-agents-enterprise> |
+| Sumber (Source) | <https://claude.com/blog/building-ai-agents-for-the-enterprise> |
 | File Mentah | `_raw/building-ai-agents-for-the-enterprise.txt` |
 
 ## Ringkasan (Bahasa Indonesia)
@@ -23,4 +23,6 @@ Panduan bagaimana organisasi terdepan memakai agen untuk mentransformasi kerja, 
 > > To help leaders chart this path, we put together a guide on the three pillars of enterprise AI transformation, with examples from organizations doing this work today: L'Oreal, Lyft, and Rakuten. The guide also covers how to bring these capabilities to every team in your organization with Claude Cowork, without requiring a custom build for each one.
 
 ---
-*Sumber resmi: <https://www.anthropic.com/news/building-ai-agents-enterprise>*
+*Sumber resmi: <https://claude.com/blog/building-ai-agents-for-the-enterprise>*
+
+<!-- Link diperbarui 2026-06-18: migrasi www.anthropic.com → claude.com (URL lama 404, diganti ke URL resmi hidup). -->

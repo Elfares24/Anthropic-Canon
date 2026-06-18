@@ -5,7 +5,7 @@
 | Kategori | Claude Managed Agents |
 | Jenis Sumber | Blog (claude.com / anthropic.com/news) |
 | Tanggal Publikasi | 2026-06-09 |
-| Sumber (Source) | <https://www.anthropic.com/news/managed-agents-schedule-vaults> |
+| Sumber (Source) | <https://claude.com/blog/whats-new-in-claude-managed-agents> |
 | File Mentah | `_raw/managed-agents-schedule-and-vaults.txt` |
 
 ## Ringkasan (Bahasa Indonesia)
@@ -27,4 +27,6 @@ Claude Managed Agents kini bisa **berjalan terjadwal** dan mengakses CLI tools &
 > > Teams are already using scheduled deployments to automate recurring work:
 
 ---
-*Sumber resmi: <https://www.anthropic.com/news/managed-agents-schedule-vaults>*
+*Sumber resmi: <https://claude.com/blog/whats-new-in-claude-managed-agents>*
+
+<!-- Link diperbarui 2026-06-18: migrasi www.anthropic.com → claude.com (URL lama 404, diganti ke URL resmi hidup). -->

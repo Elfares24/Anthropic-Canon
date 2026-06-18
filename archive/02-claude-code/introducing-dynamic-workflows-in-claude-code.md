@@ -5,7 +5,7 @@
 | Kategori | Claude Code (Agentic Coding) |
 | Jenis Sumber | Blog (claude.com / anthropic.com/news) |
 | Tanggal Publikasi | 2026-05-28 |
-| Sumber (Source) | <https://www.anthropic.com/news/dynamic-workflows-in-claude-code> |
+| Sumber (Source) | <https://claude.com/blog/introducing-dynamic-workflows-in-claude-code> |
 | File Mentah | `_raw/introducing-dynamic-workflows-in-claude-code.txt` |
 
 ## Ringkasan (Bahasa Indonesia)
@@ -23,4 +23,6 @@ Memperkenalkan **dynamic workflows** di Claude Code (kini GA) — Claude menulis
 > > Note: Dynamic workflows can consume substantially more tokens than a typical Claude Code session, so we recommend starting on a scoped task to get a feel for usage in your work.
 
 ---
-*Sumber resmi: <https://www.anthropic.com/news/dynamic-workflows-in-claude-code>*
+*Sumber resmi: <https://claude.com/blog/introducing-dynamic-workflows-in-claude-code>*
+
+<!-- Link diperbarui 2026-06-18: migrasi www.anthropic.com → claude.com (URL lama 404, diganti ke URL resmi hidup). -->

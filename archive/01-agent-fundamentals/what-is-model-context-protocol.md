@@ -5,7 +5,7 @@
 | Kategori | Fundamental Agen AI & Pola Arsitektur |
 | Jenis Sumber | Blog (claude.com / anthropic.com/news) |
 | Tanggal Publikasi | 2025-10-31 |
-| Sumber (Source) | <https://www.anthropic.com/news/what-is-model-context-protocol> |
+| Sumber (Source) | <https://claude.com/blog/what-is-model-context-protocol> |
 | File Mentah | `_raw/what-is-model-context-protocol.txt` |
 
 ## Ringkasan (Bahasa Indonesia)
@@ -21,4 +21,6 @@ Memperkenalkan **Model Context Protocol (MCP)** sebagai standar terbuka yang men
 > > The Model Context Protocol (MCP) offers a solution that is open and widely available across all AI apps and assistants. In this article, you'll learn what MCP is, how it works and why it matters, and who it's for. You'll see examples of MCP in action and understand how you can start using or building with MCP today.
 
 ---
-*Sumber resmi: <https://www.anthropic.com/news/what-is-model-context-protocol>*
+*Sumber resmi: <https://claude.com/blog/what-is-model-context-protocol>*
+
+<!-- Link diperbarui 2026-06-18: migrasi www.anthropic.com → claude.com (URL lama 404, diganti ke URL resmi hidup). -->

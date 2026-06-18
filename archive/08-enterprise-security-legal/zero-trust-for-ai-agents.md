@@ -5,7 +5,7 @@
 | Kategori | Enterprise, Security & Legal |
 | Jenis Sumber | Blog (claude.com / anthropic.com/news) |
 | Tanggal Publikasi | 2026-05-27 |
-| Sumber (Source) | <https://www.anthropic.com/news/zero-trust-for-ai-agents> |
+| Sumber (Source) | <https://claude.com/blog/zero-trust-for-ai-agents> |
 | File Mentah | `_raw/zero-trust-for-ai-agents.txt` |
 
 ## Ringkasan (Bahasa Indonesia)
@@ -21,4 +21,6 @@ Framework keamanan untuk men-deploy agen AI otonom di enterprise — mencakup la
 > > This acceleration matters twice for any organization deploying agents. The infrastructure your agents run on is exposed to AI-accelerated offense like the rest of your estate, and the agents themselves introduce autonomy to interpret goals, select tools, and execute multi-step operations. Traditional access controls won't prevent agents from misusing legitimate permissions, and monitoring needs to account for attacks designed to succeed through persistence rather than exploitation.
 
 ---
-*Sumber resmi: <https://www.anthropic.com/news/zero-trust-for-ai-agents>*
+*Sumber resmi: <https://claude.com/blog/zero-trust-for-ai-agents>*
+
+<!-- Link diperbarui 2026-06-18: migrasi www.anthropic.com → claude.com (URL lama 404, diganti ke URL resmi hidup). -->

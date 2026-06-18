@@ -5,7 +5,7 @@
 | Kategori | Claude Code (Agentic Coding) |
 | Jenis Sumber | Blog (claude.com / anthropic.com/news) |
 | Tanggal Publikasi | 2025-11-25 |
-| Sumber (Source) | <https://www.anthropic.com/news/using-claude-md-files> |
+| Sumber (Source) | <https://claude.com/blog/using-claude-md-files> |
 | File Mentah | `_raw/using-claude-md-files.txt` |
 
 ## Ringkasan (Bahasa Indonesia)
@@ -27,4 +27,6 @@ Panduan praktis memakai file **CLAUDE.md** untuk memberi Claude Code konteks per
 > > CLAUDE.md files solve this by giving Claude persistent context about your project. Think of it as a configuration file that Claude automatically incorporates into every conversation, ensuring it always knows your project structure, coding standards, and preferred workflows.
 
 ---
-*Sumber resmi: <https://www.anthropic.com/news/using-claude-md-files>*
+*Sumber resmi: <https://claude.com/blog/using-claude-md-files>*
+
+<!-- Link diperbarui 2026-06-18: migrasi www.anthropic.com → claude.com (URL lama 404, diganti ke URL resmi hidup). -->

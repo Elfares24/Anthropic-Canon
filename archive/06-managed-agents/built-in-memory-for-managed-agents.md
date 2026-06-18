@@ -5,7 +5,7 @@
 | Kategori | Claude Managed Agents |
 | Jenis Sumber | Blog (claude.com / anthropic.com/news) |
 | Tanggal Publikasi | 2026-04-23 |
-| Sumber (Source) | <https://www.anthropic.com/news/built-in-memory-managed-agents> |
+| Sumber (Source) | <https://claude.com/blog/claude-managed-agents-memory> |
 | File Mentah | `_raw/built-in-memory-for-managed-agents.txt` |
 
 ## Ringkasan (Bahasa Indonesia)
@@ -21,4 +21,6 @@
 > > We've found that agents are most effective with memory when it builds on the tools they already use. Memory on Managed Agents mounts directly onto a filesystem, so Claude can rely on the same bash and code execution capabilities that make it effective at agentic tasks. With filesystem-based memory, our latest models save more comprehensive, well-organized memories and are more discerning about what to remember for a given task.
 
 ---
-*Sumber resmi: <https://www.anthropic.com/news/built-in-memory-managed-agents>*
+*Sumber resmi: <https://claude.com/blog/claude-managed-agents-memory>*
+
+<!-- Link diperbarui 2026-06-18: migrasi www.anthropic.com → claude.com (URL lama 404, diganti ke URL resmi hidup). -->

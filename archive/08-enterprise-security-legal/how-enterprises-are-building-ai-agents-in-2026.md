@@ -5,7 +5,7 @@
 | Kategori | Enterprise, Security & Legal |
 | Jenis Sumber | Blog (claude.com / anthropic.com/news) |
 | Tanggal Publikasi | 2025-12-09 |
-| Sumber (Source) | <https://www.anthropic.com/news/enterprises-building-ai-agents-2026> |
+| Sumber (Source) | <https://claude.com/blog/how-enterprises-are-building-ai-agents-in-2026> |
 | File Mentah | `_raw/how-enterprises-are-building-ai-agents-in-2026.txt` |
 
 ## Ringkasan (Bahasa Indonesia)
@@ -25,4 +25,6 @@ Hasil survei 500+ pemimpin teknis lintas industri (kerja sama dengan firma riset
 > > More than half of organizations (57%) now deploy agents for multi-stage workflows, with 16% running cross-functional processes across multiple teams. In 2026, 81% plan to tackle more complex use cases, including 39% developing agents for multi-step processes and 29% deploying them for cross-functional projects.
 
 ---
-*Sumber resmi: <https://www.anthropic.com/news/enterprises-building-ai-agents-2026>*
+*Sumber resmi: <https://claude.com/blog/how-enterprises-are-building-ai-agents-in-2026>*
+
+<!-- Link diperbarui 2026-06-18: migrasi www.anthropic.com → claude.com (URL lama 404, diganti ke URL resmi hidup). -->

@@ -5,7 +5,7 @@
 | Kategori | Claude Code (Agentic Coding) |
 | Jenis Sumber | Blog (claude.com / anthropic.com/news) |
 | Tanggal Publikasi | 2026-04-15 |
-| Sumber (Source) | <https://www.anthropic.com/news/claude-code-session-management> |
+| Sumber (Source) | <https://claude.com/blog/using-claude-code-session-management-and-1m-context> |
 | File Mentah | `_raw/claude-code-session-management-1m-context.txt` |
 
 ## Ringkasan (Bahasa Indonesia)
@@ -27,4 +27,6 @@ Panduan praktis mengelola **sesi, konteks, dan compaction** di Claude Code, teru
 > > The context window is everything the model can "see" at once when generating its next response. It includes your system prompt, the conversation so far, every tool call and its output, and every file that's been read. Claude Code has a context window of one million tokens.
 
 ---
-*Sumber resmi: <https://www.anthropic.com/news/claude-code-session-management>*
+*Sumber resmi: <https://claude.com/blog/using-claude-code-session-management-and-1m-context>*
+
+<!-- Link diperbarui 2026-06-18: migrasi www.anthropic.com → claude.com (URL lama 404, diganti ke URL resmi hidup). -->

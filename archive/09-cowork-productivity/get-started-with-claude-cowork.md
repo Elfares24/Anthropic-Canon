@@ -3,9 +3,9 @@
 | Metadata | Nilai |
 |---|---|
 | Kategori | Claude Cowork & Produktivitas |
-| Jenis Sumber | Dokumentasi (docs.anthropic.com) |
+| Jenis Sumber | Dokumentasi (platform.claude.com/docs) |
 | Tanggal Publikasi | — |
-| Sumber (Source) | <https://support.anthropic.com/en/articles/claude-cowork> |
+| Sumber (Source) | <https://platform.claude.com/docs/en/cowork> |
 | File Mentah | `_raw/get-started-with-claude-cowork.txt` |
 
 ## Ringkasan (Bahasa Indonesia)
@@ -27,4 +27,6 @@ Artikel Help Center cara memakai **Claude Cowork** — membawa kapabilitas agent
 > > Claude Cowork uses the same agentic architecture that powers Claude Code, now accessible within Claude Desktop and without opening the terminal. Instead of responding to prompts one at a time, Claude can take on complex, multi-step tasks and execute them on your behalf.
 
 ---
-*Sumber resmi: <https://support.anthropic.com/en/articles/claude-cowork>*
+*Sumber resmi: <https://platform.claude.com/docs/en/cowork>*
+
+<!-- Link diperbarui 2026-06-18: migrasi support.anthropic.com → platform.claude.com (URL lama 404, diganti ke URL resmi hidup). -->

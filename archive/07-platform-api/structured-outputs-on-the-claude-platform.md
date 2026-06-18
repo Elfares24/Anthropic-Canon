@@ -5,7 +5,7 @@
 | Kategori | Claude Developer Platform & API |
 | Jenis Sumber | Blog (claude.com / anthropic.com/news) |
 | Tanggal Publikasi | 2025-11-14 |
-| Sumber (Source) | <https://www.anthropic.com/news/structured-outputs> |
+| Sumber (Source) | <https://claude.com/blog/structured-outputs-on-the-claude-developer-platform> |
 | File Mentah | `_raw/structured-outputs-on-the-claude-platform.txt` |
 
 ## Ringkasan (Bahasa Indonesia)
@@ -25,4 +25,6 @@ Claude Developer Platform kini mendukung **structured outputs** untuk Claude Son
 > > With structured outputs, developers can eliminate schema-related parsing errors and failed tool calls by ensuring that Claude's responses conform to a defined schema—whether you're extracting data from images, orchestrating agents, or integrating with external APIs.
 
 ---
-*Sumber resmi: <https://www.anthropic.com/news/structured-outputs>*
+*Sumber resmi: <https://claude.com/blog/structured-outputs-on-the-claude-developer-platform>*
+
+<!-- Link diperbarui 2026-06-18: migrasi www.anthropic.com → claude.com (URL lama 404, diganti ke URL resmi hidup). -->

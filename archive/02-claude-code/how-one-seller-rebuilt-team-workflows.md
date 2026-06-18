@@ -5,7 +5,7 @@
 | Kategori | Claude Code (Agentic Coding) |
 | Jenis Sumber | Blog (claude.com / anthropic.com/news) |
 | Tanggal Publikasi | 2026-06-05 |
-| Sumber (Source) | <https://www.anthropic.com/news/seller-rebuilt-workflows> |
+| Sumber (Source) | <https://claude.com/blog/how-anthropic-uses-claude-gtm-engineering> |
 | File Mentah | `_raw/how-one-seller-rebuilt-team-workflows.txt` |
 
 ## Ringkasan (Bahasa Indonesia)
@@ -29,4 +29,6 @@ Kisah Jared Sires, GTM product manager Anthropic, yang sebelum bergabung (2024) 
 > > Jared turned to Claude Code for help. With no coding experience, he created CLAFTS, short for Claude Drafts: an application that lives inside Gmail and uses the Claude API to draft replies to customer emails. It took multiple iterations, but eventually Jared estimates CLAFTS was saving him two to three hours a day. He shared it in Slack the next morning, and within 24 hours, others from the sales organization had started using it with similar results.
 
 ---
-*Sumber resmi: <https://www.anthropic.com/news/seller-rebuilt-workflows>*
+*Sumber resmi: <https://claude.com/blog/how-anthropic-uses-claude-gtm-engineering>*
+
+<!-- Link diperbarui 2026-06-18: migrasi www.anthropic.com → claude.com (URL lama 404, diganti ke URL resmi hidup). -->

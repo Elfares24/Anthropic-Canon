@@ -3,9 +3,9 @@
 | Metadata | Nilai |
 |---|---|
 | Kategori | Enterprise, Security & Legal |
-| Jenis Sumber | Halaman Produk/Solusi |
+| Jenis Sumber | Halaman Produk/Solusi (claude.com/solutions) |
 | Tanggal Publikasi | — |
-| Sumber (Source) | <https://www.anthropic.com/solutions/legal> |
+| Sumber (Source) | <https://claude.com/solutions/legal> |
 | File Mentah | `_raw/claude-legal-solutions.txt` |
 
 ## Ringkasan (Bahasa Indonesia)
@@ -25,4 +25,6 @@ Halaman solusi **Claude legal solutions** — Claude menangani riset, drafting, 
 > > “Our approach in the Freshfields Lab has always been to build on the best available technology. Claude’s capabilities have become an essential part of our proprietary AI-powered solutions. With this collaboration, we are going further: co-developing agentic workflows with Anthropic that can handle multi-step legal tasks end-to-end. For our clients, that translates into faster, more precise and more scalable legal services.”
 
 ---
-*Sumber resmi: <https://www.anthropic.com/solutions/legal>*
+*Sumber resmi: <https://claude.com/solutions/legal>*
+
+<!-- Link diperbarui 2026-06-18: migrasi www.anthropic.com → claude.com (URL lama 404, diganti ke URL resmi hidup). -->

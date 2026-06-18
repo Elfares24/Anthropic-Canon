@@ -5,7 +5,7 @@
 | Kategori | Agent Skills |
 | Jenis Sumber | Blog (claude.com / anthropic.com/news) |
 | Tanggal Publikasi | 2025-11-12 |
-| Sumber (Source) | <https://www.anthropic.com/news/improving-frontend-design-through-skills> |
+| Sumber (Source) | <https://claude.com/blog/improving-frontend-design-through-skills> |
 | File Mentah | `_raw/improving-frontend-design-through-skills.txt` |
 
 ## Ringkasan (Bahasa Indonesia)
@@ -25,4 +25,6 @@ Praktik terbaik membangun desain frontend yang lebih kaya & terkustomisasi denga
 > > The good news is that Claude is highly steerable with the right prompting. Tell Claude to "avoid Inter and Roboto" or "use atmospheric backgrounds instead of solid colors," and results improve immediately. This sensitivity to guidance is a feature; it means Claude can adapt to different design contexts, constraints, and aesthetic preferences.
 
 ---
-*Sumber resmi: <https://www.anthropic.com/news/improving-frontend-design-through-skills>*
+*Sumber resmi: <https://claude.com/blog/improving-frontend-design-through-skills>*
+
+<!-- Link diperbarui 2026-06-18: migrasi www.anthropic.com → claude.com (URL lama 404, diganti ke URL resmi hidup). -->

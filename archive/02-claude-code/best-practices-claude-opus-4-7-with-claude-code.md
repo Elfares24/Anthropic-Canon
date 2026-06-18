@@ -5,7 +5,7 @@
 | Kategori | Claude Code (Agentic Coding) |
 | Jenis Sumber | Blog (claude.com / anthropic.com/news) |
 | Tanggal Publikasi | 2026-04-16 |
-| Sumber (Source) | <https://www.anthropic.com/news/best-practices-opus-4-7> |
+| Sumber (Source) | <https://claude.com/blog/best-practices-for-using-claude-opus-4-7-with-claude-code> |
 | File Mentah | `_raw/best-practices-claude-opus-4-7-with-claude-code.txt` |
 
 ## Ringkasan (Bahasa Indonesia)
@@ -23,4 +23,6 @@ Praktik terbaik memakai **Claude Opus 4.7** dengan Claude Code. Opus 4.7 adalah 
 > > This post walks through what’s changed and how to most effectively use Opus 4.7 in Claude Code.
 
 ---
-*Sumber resmi: <https://www.anthropic.com/news/best-practices-opus-4-7>*
+*Sumber resmi: <https://claude.com/blog/best-practices-for-using-claude-opus-4-7-with-claude-code>*
+
+<!-- Link diperbarui 2026-06-18: migrasi www.anthropic.com → claude.com (URL lama 404, diganti ke URL resmi hidup). -->

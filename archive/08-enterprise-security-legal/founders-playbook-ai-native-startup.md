@@ -5,7 +5,7 @@
 | Kategori | Enterprise, Security & Legal |
 | Jenis Sumber | Blog (claude.com / anthropic.com/news) |
 | Tanggal Publikasi | 2026-05-14 |
-| Sumber (Source) | <https://www.anthropic.com/news/founders-playbook> |
+| Sumber (Source) | <https://claude.com/blog/the-founders-playbook> |
 | File Mentah | `_raw/founders-playbook-ai-native-startup.txt` |
 
 ## Ringkasan (Bahasa Indonesia)
@@ -25,4 +25,6 @@ Bagaimana founder memakai AI di tiap tahap perjalanan startup, dengan latihan pr
 > > Architecture, scope, and security practices that keep AI-generated MVP codebases from accruing technical debt
 
 ---
-*Sumber resmi: <https://www.anthropic.com/news/founders-playbook>*
+*Sumber resmi: <https://claude.com/blog/the-founders-playbook>*
+
+<!-- Link diperbarui 2026-06-18: migrasi www.anthropic.com → claude.com (URL lama 404, diganti ke URL resmi hidup). -->

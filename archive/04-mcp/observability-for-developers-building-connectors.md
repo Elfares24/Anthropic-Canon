@@ -5,7 +5,7 @@
 | Kategori | Model Context Protocol (MCP) & Connectors |
 | Jenis Sumber | Blog (claude.com / anthropic.com/news) |
 | Tanggal Publikasi | 2026-06-08 |
-| Sumber (Source) | <https://www.anthropic.com/news/connector-observability> |
+| Sumber (Source) | <https://claude.com/blog/observability-for-developers-building-connectors> |
 | File Mentah | `_raw/observability-for-developers-building-connectors.txt` |
 
 ## Ringkasan (Bahasa Indonesia)
@@ -29,4 +29,6 @@ Developer kini bisa memonitor performa connector mereka lintas produk Claude dan
 > > Available today in public beta. Find it in Claude under Directory in Organization settings. Requires Admin or Owner access on a Team or Enterprise plan. On Enterprise, Owners can also delegate access with a custom role that has the Directory management or Libraries permission.
 
 ---
-*Sumber resmi: <https://www.anthropic.com/news/connector-observability>*
+*Sumber resmi: <https://claude.com/blog/observability-for-developers-building-connectors>*
+
+<!-- Link diperbarui 2026-06-18: migrasi www.anthropic.com → claude.com (URL lama 404, diganti ke URL resmi hidup). -->

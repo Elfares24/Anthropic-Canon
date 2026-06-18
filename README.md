@@ -84,3 +84,21 @@ File berikut **sengaja DIKECUALIKAN** dari arsip publik:
 
 ---
 *Di-generate otomatis oleh `_scripts/build_archive.py`. Batch 1 — fondasi arsip kanonik.*
+
+## Audit Link (2026-06-18)
+
+Audit tautan sumber dilakukan 2026-06-18 dengan `curl` batch (HTTP status) terhadap **86 URL** di `manifest.json`.
+
+- **31 URL** OK (docs.anthropic.com, modelcontextprotocol.io, github.com, beberapa anthropic.com/news)
+- **55 URL** mati (HTTP 404) — mayoritas `anthropic.com/news/*` karena **blog resmi pindah domain** ke `claude.com/blog/*`.
+- **55/55 berhasil di-remap** ke URL resmi hidup melalui pencocokan judul terhadap `claude.com/sitemap.xml` (668 entri `/blog/`) + verifikasi `curl` 200.
+
+Domain tujuan remap:
+
+| Domain | Jumlah | Keterangan |
+|---|---|---|
+| `claude.com/blog` | 53 | Blog produk resmi (pindahan dari anthropic.com/news) |
+| `code.claude.com/docs` | 1 | Dokumentasi Claude Code |
+| `platform.claude.com/docs` | 1 | Dokumentasi platform / Help Center |
+
+Tidak ada link yang ditinggalkan mati. Tidak ada `<!-- TODO: verify -->` yang dipasang karena semua versi hidup ditemukan. Tiap file artikel yang di-remap diberi komentar HTML `<!-- Link diperbarui 2026-06-18: ... -->` di bagian akhir.

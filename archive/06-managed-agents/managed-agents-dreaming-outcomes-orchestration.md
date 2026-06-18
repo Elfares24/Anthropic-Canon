@@ -5,7 +5,7 @@
 | Kategori | Claude Managed Agents |
 | Jenis Sumber | Blog (claude.com / anthropic.com/news) |
 | Tanggal Publikasi | 2026-05-06 |
-| Sumber (Source) | <https://www.anthropic.com/news/managed-agents-dreaming> |
+| Sumber (Source) | <https://claude.com/blog/new-in-claude-managed-agents> |
 | File Mentah | `_raw/managed-agents-dreaming-outcomes-orchestration.txt` |
 
 ## Ringkasan (Bahasa Indonesia)
@@ -25,4 +25,6 @@ Meluncurkan **dreaming** di Claude Managed Agents (research preview) — memperl
 > > Dreaming surfaces patterns that a single agent can’t see on its own, including recurring mistakes, workflows that agents converge on, and preferences shared across a team. It also restructures memory so it stays high-signal as it evolves. This is especially useful for long-running work and multiagent orchestration.
 
 ---
-*Sumber resmi: <https://www.anthropic.com/news/managed-agents-dreaming>*
+*Sumber resmi: <https://claude.com/blog/new-in-claude-managed-agents>*
+
+<!-- Link diperbarui 2026-06-18: migrasi www.anthropic.com → claude.com (URL lama 404, diganti ke URL resmi hidup). -->

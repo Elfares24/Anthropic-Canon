@@ -5,7 +5,7 @@
 | Kategori | Claude Code (Agentic Coding) |
 | Jenis Sumber | Blog (claude.com / anthropic.com/news) |
 | Tanggal Publikasi | 2025-11-10 |
-| Sumber (Source) | <https://www.anthropic.com/news/prompt-engineering-best-practices> |
+| Sumber (Source) | <https://claude.com/blog/best-practices-for-prompt-engineering> |
 | File Mentah | `_raw/best-practices-for-prompt-engineering.txt` |
 
 ## Ringkasan (Bahasa Indonesia)
@@ -25,4 +25,6 @@ Praktik terbaik **prompt engineering** dari tim di balik Claude. Konteks: *conte
 > > To help you get started, we've assembled some of our team's best practices, including practical methods designed to improve your results right away. We'll start with simple habits you can use today, then scale up to advanced methods for complex projects.
 
 ---
-*Sumber resmi: <https://www.anthropic.com/news/prompt-engineering-best-practices>*
+*Sumber resmi: <https://claude.com/blog/best-practices-for-prompt-engineering>*
+
+<!-- Link diperbarui 2026-06-18: migrasi www.anthropic.com → claude.com (URL lama 404, diganti ke URL resmi hidup). -->

@@ -5,7 +5,7 @@
 | Kategori | Claude Code (Agentic Coding) |
 | Jenis Sumber | Blog (claude.com / anthropic.com/news) |
 | Tanggal Publikasi | 2025-10-08 |
-| Sumber (Source) | <https://www.anthropic.com/news/beyond-permission-prompts> |
+| Sumber (Source) | <https://claude.com/blog/beyond-permission-prompts-making-claude-code-more-secure-and-autonomous> |
 | File Mentah | `_raw/beyond-permission-prompts.txt` |
 
 ## Ringkasan (Bahasa Indonesia)
@@ -25,4 +25,6 @@ Memperkenalkan dua fitur baru di Claude Code yang dibangun di atas **sandboxing*
 > > To help address this, we’ve introduced two new features in Claude Code built on top of sandboxing, both of which are designed to provide a more secure place for developers to work, while also allowing Claude to run more autonomously and with fewer permission prompts. ByThese features are examples of native sandboxing: defining set boundaries within which Claude can work freely, they increase security and agency..
 
 ---
-*Sumber resmi: <https://www.anthropic.com/news/beyond-permission-prompts>*
+*Sumber resmi: <https://claude.com/blog/beyond-permission-prompts-making-claude-code-more-secure-and-autonomous>*
+
+<!-- Link diperbarui 2026-06-18: migrasi www.anthropic.com → claude.com (URL lama 404, diganti ke URL resmi hidup). -->

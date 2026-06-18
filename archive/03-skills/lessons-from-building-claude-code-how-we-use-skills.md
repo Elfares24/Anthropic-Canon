@@ -5,7 +5,7 @@
 | Kategori | Agent Skills |
 | Jenis Sumber | Blog (claude.com / anthropic.com/news) |
 | Tanggal Publikasi | 2026-06-03 |
-| Sumber (Source) | <https://www.anthropic.com/news/how-we-use-skills> |
+| Sumber (Source) | <https://claude.com/blog/lessons-from-building-claude-code-how-we-use-skills> |
 | File Mentah | `_raw/lessons-from-building-claude-code-how-we-use-skills.txt` |
 
 ## Ringkasan (Bahasa Indonesia)
@@ -27,4 +27,6 @@ Pembelajaran membangun & men-scale ratusan skills secara internal di Anthropic. 
 > > A common misconception we hear about skills is that they are “just markdown files.” They’re actually folders that can include scripts, assets, data, etc. that the agent can discover, explore and manipulate.
 
 ---
-*Sumber resmi: <https://www.anthropic.com/news/how-we-use-skills>*
+*Sumber resmi: <https://claude.com/blog/lessons-from-building-claude-code-how-we-use-skills>*
+
+<!-- Link diperbarui 2026-06-18: migrasi www.anthropic.com → claude.com (URL lama 404, diganti ke URL resmi hidup). -->

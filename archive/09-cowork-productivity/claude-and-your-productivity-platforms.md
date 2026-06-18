@@ -5,7 +5,7 @@
 | Kategori | Claude Cowork & Produktivitas |
 | Jenis Sumber | Blog (claude.com / anthropic.com/news) |
 | Tanggal Publikasi | 2025-10-16 |
-| Sumber (Source) | <https://www.anthropic.com/news/claude-productivity-platforms> |
+| Sumber (Source) | <https://claude.com/blog/productivity-platforms> |
 | File Mentah | `_raw/claude-and-your-productivity-platforms.txt` |
 
 ## Ringkasan (Bahasa Indonesia)
@@ -25,4 +25,6 @@ Claude kini terintegrasi dengan **Microsoft 365** dan menawarkan enterprise sear
 > > Microsoft Outlook: Access email threads, analyze communications patterns, and extract insights from your correspondences to understand project status, client feedback, or team alignment.
 
 ---
-*Sumber resmi: <https://www.anthropic.com/news/claude-productivity-platforms>*
+*Sumber resmi: <https://claude.com/blog/productivity-platforms>*
+
+<!-- Link diperbarui 2026-06-18: migrasi www.anthropic.com → claude.com (URL lama 404, diganti ke URL resmi hidup). -->

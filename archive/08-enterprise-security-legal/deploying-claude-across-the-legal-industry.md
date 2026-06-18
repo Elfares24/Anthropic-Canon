@@ -5,7 +5,7 @@
 | Kategori | Enterprise, Security & Legal |
 | Jenis Sumber | Blog (claude.com / anthropic.com/news) |
 | Tanggal Publikasi | 2026-05-15 |
-| Sumber (Source) | <https://www.anthropic.com/news/deploying-claude-legal-industry> |
+| Sumber (Source) | <https://claude.com/blog/deploying-claude-across-the-legal-industry> |
 | File Mentah | `_raw/deploying-claude-across-the-legal-industry.txt` |
 
 ## Ringkasan (Bahasa Indonesia)
@@ -23,4 +23,6 @@ Bagaimana profesional hukum memakai Claude untuk mempercepat workflow tedious â€
 > > Claude Cowork for matter-level work that spans files and apps;
 
 ---
-*Sumber resmi: <https://www.anthropic.com/news/deploying-claude-legal-industry>*
+*Sumber resmi: <https://claude.com/blog/deploying-claude-across-the-legal-industry>*
+
+<!-- Link diperbarui 2026-06-18: migrasi www.anthropic.com â†’ claude.com (URL lama 404, diganti ke URL resmi hidup). -->

@@ -5,7 +5,7 @@
 | Kategori | Agent Skills |
 | Jenis Sumber | Blog (claude.com / anthropic.com/news) |
 | Tanggal Publikasi | 2026-01-22 |
-| Sumber (Source) | <https://www.anthropic.com/news/building-agents-with-skills> |
+| Sumber (Source) | <https://claude.com/blog/building-agents-with-skills-equipping-agents-for-specialized-work> |
 | File Mentah | `_raw/building-agents-with-skills.txt` |
 
 ## Ringkasan (Bahasa Indonesia)
@@ -25,4 +25,6 @@ Membahas **membangun agen dengan Skills** — Skills mengemas keahlian domain da
 > > But as we've built and deployed these agents, we keep running into the same gap: agents have intelligence and capabilities, but not always the expertise to effectively tackle real work. This led us to create Agent Skills. Skills are organized collections of files that package domain expertise - workflows, best practices, scripts - in a format agents can access and apply. They turn a capable generalist into a knowledgeable specialist.
 
 ---
-*Sumber resmi: <https://www.anthropic.com/news/building-agents-with-skills>*
+*Sumber resmi: <https://claude.com/blog/building-agents-with-skills-equipping-agents-for-specialized-work>*
+
+<!-- Link diperbarui 2026-06-18: migrasi www.anthropic.com → claude.com (URL lama 404, diganti ke URL resmi hidup). -->

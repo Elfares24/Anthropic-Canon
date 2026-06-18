@@ -3,9 +3,9 @@
 | Metadata | Nilai |
 |---|---|
 | Kategori | Enterprise, Security & Legal |
-| Jenis Sumber | Halaman Produk/Solusi |
+| Jenis Sumber | Halaman Produk/Solusi (claude.com/product) |
 | Tanggal Publikasi | — |
-| Sumber (Source) | <https://www.anthropic.com/claude-security> |
+| Sumber (Source) | <https://claude.com/product/claude-security> |
 | File Mentah | `_raw/claude-security-by-anthropic.txt` |
 
 ## Ringkasan (Bahasa Indonesia)
@@ -23,4 +23,6 @@
 > > Claude Security reads code the way a security researcher would. It follows variables across files, and reasons about which inputs can be trusted. Findings are written the way one engineer would explain them to another: what the issue is, why it matters, what to change. And it can propose the patch.
 
 ---
-*Sumber resmi: <https://www.anthropic.com/claude-security>*
+*Sumber resmi: <https://claude.com/product/claude-security>*
+
+<!-- Link diperbarui 2026-06-18: migrasi www.anthropic.com → claude.com (URL lama 404, diganti ke URL resmi hidup). -->

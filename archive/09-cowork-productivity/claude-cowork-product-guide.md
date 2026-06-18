@@ -5,7 +5,7 @@
 | Kategori | Claude Cowork & Produktivitas |
 | Jenis Sumber | Blog (claude.com / anthropic.com/news) |
 | Tanggal Publikasi | 2026-06-05 |
-| Sumber (Source) | <https://www.anthropic.com/news/claude-cowork-product-guide> |
+| Sumber (Source) | <https://claude.com/blog/the-claude-cowork-product-guide> |
 | File Mentah | `_raw/claude-cowork-product-guide.txt` |
 
 ## Ringkasan (Bahasa Indonesia)
@@ -21,4 +21,6 @@ Panduan memulai dengan **Claude Cowork** — workflow, kebiasaan, dan plugin yan
 > > Claude Cowork, our new knowledge work agent, lets you delegate this work to Claude so you can focus on solving more the strategic and creative problems that's occupying your time. Running in the Claude desktop app, Claude Cowork reads and writes local files, works across connected apps like Slack and Google Drive, and carries multi-step tasks through to real deliverables, with citations back to the actual files and messages. You describe the goal, desired outcome and cadence, and Claude lays out the steps and does the work, ensuring that you're along every step of the way.
 
 ---
-*Sumber resmi: <https://www.anthropic.com/news/claude-cowork-product-guide>*
+*Sumber resmi: <https://claude.com/blog/the-claude-cowork-product-guide>*
+
+<!-- Link diperbarui 2026-06-18: migrasi www.anthropic.com → claude.com (URL lama 404, diganti ke URL resmi hidup). -->

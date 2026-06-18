@@ -5,7 +5,7 @@
 | Kategori | Agent Skills |
 | Jenis Sumber | Blog (claude.com / anthropic.com/news) |
 | Tanggal Publikasi | 2025-11-19 |
-| Sumber (Source) | <https://www.anthropic.com/news/how-to-create-skills> |
+| Sumber (Source) | <https://claude.com/blog/how-to-create-skills-key-steps-limitations-and-examples> |
 | File Mentah | `_raw/how-to-create-skills-key-steps.txt` |
 
 ## Ringkasan (Bahasa Indonesia)
@@ -25,4 +25,6 @@ Panduan membuat **Skills** yang menghasilkan output Claude lebih kuat & efektif.
 > > Follow this structured approach to build skills that trigger more reliably.
 
 ---
-*Sumber resmi: <https://www.anthropic.com/news/how-to-create-skills>*
+*Sumber resmi: <https://claude.com/blog/how-to-create-skills-key-steps-limitations-and-examples>*
+
+<!-- Link diperbarui 2026-06-18: migrasi www.anthropic.com → claude.com (URL lama 404, diganti ke URL resmi hidup). -->

@@ -5,7 +5,7 @@
 | Kategori | Context, Memory & Prompt Caching |
 | Jenis Sumber | Blog (claude.com / anthropic.com/news) |
 | Tanggal Publikasi | 2025-09-29 |
-| Sumber (Source) | <https://www.anthropic.com/news/managing-context-claude-platform> |
+| Sumber (Source) | <https://claude.com/blog/context-management> |
 | File Mentah | `_raw/managing-context-on-the-claude-platform.txt` |
 | Status | ♻️ **RECOVERED** — direkonstruksi dari metadata manifest (arsip terpotong saat transfer) |
 
@@ -24,4 +24,6 @@ Artikel memperkenalkan dua kapabilitas baru di Claude Developer Platform untuk m
 > ⚠️ Artikel ini hilang akibat file `archive (1).tar.gz` terpotong (EOF error) saat upload. Konten direkonstruksi berdasarkan judul, tanggal, dan sumber resmi pada `manifest.json`. **Verifikasi terhadap sumber asli dianjurkan** sebelum digunakan sebagai rujukan kanonik.
 
 ---
-*Sumber resmi: <https://www.anthropic.com/news/managing-context-claude-platform>*
+*Sumber resmi: <https://claude.com/blog/context-management>*
+
+<!-- Link diperbarui 2026-06-18: migrasi www.anthropic.com → claude.com (URL lama 404, diganti ke URL resmi hidup). -->

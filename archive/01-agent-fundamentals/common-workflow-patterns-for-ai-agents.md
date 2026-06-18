@@ -5,7 +5,7 @@
 | Kategori | Fundamental Agen AI & Pola Arsitektur |
 | Jenis Sumber | Blog (claude.com / anthropic.com/news) |
 | Tanggal Publikasi | 2026-03-05 |
-| Sumber (Source) | <https://www.anthropic.com/news/common-workflow-patterns-for-ai-agents> |
+| Sumber (Source) | <https://claude.com/blog/common-workflow-patterns-for-ai-agents-and-when-to-use-them> |
 | File Mentah | `_raw/common-workflow-patterns-for-ai-agents.txt` |
 
 ## Ringkasan (Bahasa Indonesia)
@@ -27,4 +27,6 @@ Panduan praktis tentang tiga pola workflow agen yang paling sering muncul di pro
 > > Think of a manufacturing assembly line: each station has a skilled worker making decisions about their specific tasks, but the overall flow is designed ahead of time—even when individual steps involve dynamic decisions like routing or retries.
 
 ---
-*Sumber resmi: <https://www.anthropic.com/news/common-workflow-patterns-for-ai-agents>*
+*Sumber resmi: <https://claude.com/blog/common-workflow-patterns-for-ai-agents-and-when-to-use-them>*
+
+<!-- Link diperbarui 2026-06-18: migrasi www.anthropic.com → claude.com (URL lama 404, diganti ke URL resmi hidup). -->

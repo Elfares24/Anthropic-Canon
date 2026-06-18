@@ -5,7 +5,7 @@
 | Kategori | Claude Code (Agentic Coding) |
 | Jenis Sumber | Blog (claude.com / anthropic.com/news) |
 | Tanggal Publikasi | 2025-10-30 |
-| Sumber (Source) | <https://www.anthropic.com/news/introduction-to-agentic-coding> |
+| Sumber (Source) | <https://claude.com/blog/introduction-to-agentic-coding> |
 | File Mentah | `_raw/introduction-to-agentic-coding.txt` |
 
 ## Ringkasan (Bahasa Indonesia)
@@ -25,4 +25,6 @@ Menjelaskan evolusi AI coding dari autocomplete (memprediksi baris berikutnya) m
 > > The key distinction lies in autonomy and scope. Traditional AI tools analyze code visible in your editor and suggest the next fragment. Agentic coding tools read entire codebases, understand file relationships across directories, execute commands to verify changes work, and iterate until tests pass and requirements are met. This autonomy extends across the development cycle, with each step happening without requiring you to manually orchestrate the workflow.
 
 ---
-*Sumber resmi: <https://www.anthropic.com/news/introduction-to-agentic-coding>*
+*Sumber resmi: <https://claude.com/blog/introduction-to-agentic-coding>*
+
+<!-- Link diperbarui 2026-06-18: migrasi www.anthropic.com → claude.com (URL lama 404, diganti ke URL resmi hidup). -->

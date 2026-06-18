@@ -5,7 +5,7 @@
 | Kategori | Claude Cowork & Produktivitas |
 | Jenis Sumber | Blog (claude.com / anthropic.com/news) |
 | Tanggal Publikasi | 2026-04-29 |
-| Sumber (Source) | <https://www.anthropic.com/news/product-development-agentic-era> |
+| Sumber (Source) | <https://claude.com/blog/product-development-in-the-agentic-era> |
 | File Mentah | `_raw/product-development-in-the-agentic-era.txt` |
 
 ## Ringkasan (Bahasa Indonesia)
@@ -23,4 +23,6 @@ Jess Yan, product manager Claude Managed Agents, berbagi bagaimana ia memakai pr
 > > With Claude, I can pressure test ideas, automate workflows, and get unstuck. I'm finally spending real time with our users and my team on the part of the job that always mattered most: the craft. While these new workflows changed my day-to-day, the most meaningful shifts happened when we started developing Claude Managed Agents (currently in beta), a suite of composable APIs for building and deploying cloud-hosted agents at scale.
 
 ---
-*Sumber resmi: <https://www.anthropic.com/news/product-development-agentic-era>*
+*Sumber resmi: <https://claude.com/blog/product-development-in-the-agentic-era>*
+
+<!-- Link diperbarui 2026-06-18: migrasi www.anthropic.com → claude.com (URL lama 404, diganti ke URL resmi hidup). -->

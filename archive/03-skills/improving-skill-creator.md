@@ -5,7 +5,7 @@
 | Kategori | Agent Skills |
 | Jenis Sumber | Blog (claude.com / anthropic.com/news) |
 | Tanggal Publikasi | 2026-03-03 |
-| Sumber (Source) | <https://www.anthropic.com/news/improving-skill-creator> |
+| Sumber (Source) | <https://claude.com/blog/improving-skill-creator-test-measure-and-refine-agent-skills> |
 | File Mentah | `_raw/improving-skill-creator.txt` |
 
 ## Ringkasan (Bahasa Indonesia)
@@ -27,4 +27,6 @@
 > > Today we're announcing skill-creator enhancements that help authors build with more confidence. We are bringing some of the rigor of software development (testing, benchmarking, iterative improvement) to skill authoring without requiring anyone to write code.
 
 ---
-*Sumber resmi: <https://www.anthropic.com/news/improving-skill-creator>*
+*Sumber resmi: <https://claude.com/blog/improving-skill-creator-test-measure-and-refine-agent-skills>*
+
+<!-- Link diperbarui 2026-06-18: migrasi www.anthropic.com → claude.com (URL lama 404, diganti ke URL resmi hidup). -->

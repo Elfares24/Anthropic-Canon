@@ -5,7 +5,7 @@
 | Kategori | Claude Code (Agentic Coding) |
 | Jenis Sumber | Blog (claude.com / anthropic.com/news) |
 | Tanggal Publikasi | 2026-03-19 |
-| Sumber (Source) | <https://www.anthropic.com/news/product-management-on-the-ai-exponential> |
+| Sumber (Source) | <https://claude.com/blog/product-management-on-the-ai-exponential> |
 | File Mentah | `_raw/product-management-on-the-ai-exponential.txt` |
 
 ## Ringkasan (Bahasa Indonesia)
@@ -25,4 +25,6 @@ Head of Product Claude Code, Cat Wu, berbagi bagaimana tim product management me
 > > The speed of model progress keeps expanding what's possible. The traditional product management playbook is built on the assumption that what's technologically possible at the start of a project is roughly what's possible at the end. PMs would gather enough information upfront to make confident bets about the future, then execute against a plan over the course of months.
 
 ---
-*Sumber resmi: <https://www.anthropic.com/news/product-management-on-the-ai-exponential>*
+*Sumber resmi: <https://claude.com/blog/product-management-on-the-ai-exponential>*
+
+<!-- Link diperbarui 2026-06-18: migrasi www.anthropic.com → claude.com (URL lama 404, diganti ke URL resmi hidup). -->

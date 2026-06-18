@@ -5,7 +5,7 @@
 | Kategori | Claude Cowork & Produktivitas |
 | Jenis Sumber | Blog (claude.com / anthropic.com/news) |
 | Tanggal Publikasi | 2026-04-29 |
-| Sumber (Source) | <https://www.anthropic.com/news/deploying-agentic-ai-cowork> |
+| Sumber (Source) | <https://claude.com/blog/new-guide-deploying-claude-across-the-enterprise-with-claude-cowork> |
 | File Mentah | `_raw/deploying-agentic-ai-across-enterprise-cowork.txt` |
 
 ## Ringkasan (Bahasa Indonesia)
@@ -25,4 +25,6 @@ Bagaimana organisasi memakai **Claude Cowork** untuk mentransformasi kerja sehar
 > > Now, Claude Cowork brings that same capability to the desktop for everyone else at your company: analysts, lawyers, account executives, marketers, and more. Claude Cowork meets work where it already lives: local files and folders, connected apps like Slack and Google Drive, and the browser. Paired with Claude for Excel and Claude for PowerPoint, it can also carry context across spreadsheets and slide decks in a single workflow. And with plugins, skills, and commands, Claude becomes even more capable and customizable to your work environment.
 
 ---
-*Sumber resmi: <https://www.anthropic.com/news/deploying-agentic-ai-cowork>*
+*Sumber resmi: <https://claude.com/blog/new-guide-deploying-claude-across-the-enterprise-with-claude-cowork>*
+
+<!-- Link diperbarui 2026-06-18: migrasi www.anthropic.com → claude.com (URL lama 404, diganti ke URL resmi hidup). -->

@@ -5,7 +5,7 @@
 | Kategori | Claude Code (Agentic Coding) |
 | Jenis Sumber | Blog (claude.com / anthropic.com/news) |
 | Tanggal Publikasi | 2026-06-03 |
-| Sumber (Source) | <https://www.anthropic.com/news/running-an-ai-native-engineering-org> |
+| Sumber (Source) | <https://claude.com/blog/running-an-ai-native-engineering-org> |
 | File Mentah | `_raw/running-an-ai-native-engineering-org.txt` |
 
 ## Ringkasan (Bahasa Indonesia)
@@ -23,4 +23,6 @@ Refleksi Director of Engineering Claude Code & Claude Cowork, Fiona Fung (Code w
 > > On the Claude Code team, writing code, writing tests, and refactoring rarely slows us down anymore. But the bottlenecks didn’t go away when agentic coding took away the actual need to type code. Verification, code review, and security took their place.
 
 ---
-*Sumber resmi: <https://www.anthropic.com/news/running-an-ai-native-engineering-org>*
+*Sumber resmi: <https://claude.com/blog/running-an-ai-native-engineering-org>*
+
+<!-- Link diperbarui 2026-06-18: migrasi www.anthropic.com → claude.com (URL lama 404, diganti ke URL resmi hidup). -->

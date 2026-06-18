@@ -5,7 +5,7 @@
 | Kategori | Claude Code (Agentic Coding) |
 | Jenis Sumber | Blog (claude.com / anthropic.com/news) |
 | Tanggal Publikasi | 2025-10-15 |
-| Sumber (Source) | <https://www.anthropic.com/news/scaling-agentic-coding> |
+| Sumber (Source) | <https://claude.com/blog/scaling-agentic-coding> |
 | File Mentah | `_raw/scale-agentic-coding-across-engineering-org.txt` |
 
 ## Ringkasan (Bahasa Indonesia)
@@ -27,4 +27,6 @@ Panduan untuk pemimpin teknis: bergerak dari eksperimen terisolasi menuju adopsi
 > > Working with engineering teams across different industries has surfaced common patterns. Successful adoption depends less on the specific tool and more on how you approach workflow changes, skill development, team dynamics, and success measurement.
 
 ---
-*Sumber resmi: <https://www.anthropic.com/news/scaling-agentic-coding>*
+*Sumber resmi: <https://claude.com/blog/scaling-agentic-coding>*
+
+<!-- Link diperbarui 2026-06-18: migrasi www.anthropic.com → claude.com (URL lama 404, diganti ke URL resmi hidup). -->

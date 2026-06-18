@@ -5,7 +5,7 @@
 | Kategori | Claude Code (Agentic Coding) |
 | Jenis Sumber | Blog (claude.com / anthropic.com/news) |
 | Tanggal Publikasi | 2026-04-30 |
-| Sumber (Source) | <https://www.anthropic.com/news/prompt-caching-is-everything> |
+| Sumber (Source) | <https://claude.com/blog/lessons-from-building-claude-code-prompt-caching-is-everything> |
 | File Mentah | `_raw/lessons-prompt-caching-is-everything.txt` |
 
 ## Ringkasan (Bahasa Indonesia)
@@ -29,4 +29,6 @@ Pembelajaran dari membangun Claude Code: **prompt caching adalah segalanya**. Pr
 > > These are the (often unintuitive) lessons we've learned from optimizing prompt caching at scale.
 
 ---
-*Sumber resmi: <https://www.anthropic.com/news/prompt-caching-is-everything>*
+*Sumber resmi: <https://claude.com/blog/lessons-from-building-claude-code-prompt-caching-is-everything>*
+
+<!-- Link diperbarui 2026-06-18: migrasi www.anthropic.com → claude.com (URL lama 404, diganti ke URL resmi hidup). -->

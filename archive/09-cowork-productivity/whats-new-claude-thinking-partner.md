@@ -5,7 +5,7 @@
 | Kategori | Claude Cowork & Produktivitas |
 | Jenis Sumber | Blog (claude.com / anthropic.com/news) |
 | Tanggal Publikasi | 2025-11-20 |
-| Sumber (Source) | <https://www.anthropic.com/news/claude-thinking-partner> |
+| Sumber (Source) | <https://claude.com/blog/your-thinking-partner> |
 | File Mentah | `_raw/whats-new-claude-thinking-partner.txt` |
 
 ## Ringkasan (Bahasa Indonesia)
@@ -23,3 +23,5 @@ Selama beberapa minggu terakhir, Anthropic merilis fitur yang membantu Claude me
 > > Your best work doesn't happen all at once. It starts as a rough idea, then takes shape through conversation, iteration, and building.
 > >
 > > We’ve shipped a lot of n
+
+<!-- Link diperbarui 2026-06-18: migrasi www.anthropic.com → claude.com (URL lama 404, diganti ke URL resmi hidup). -->

@@ -5,7 +5,7 @@
 | Kategori | Enterprise, Security & Legal |
 | Jenis Sumber | Blog (claude.com / anthropic.com/news) |
 | Tanggal Publikasi | 2025-10-01 |
-| Sumber (Source) | <https://www.anthropic.com/news/enterprise-ai-transformation> |
+| Sumber (Source) | <https://claude.com/blog/driving-ai-transformation-with-claude> |
 | File Mentah | `_raw/how-enterprises-driving-ai-transformation.txt` |
 
 ## Ringkasan (Bahasa Indonesia)
@@ -21,4 +21,6 @@ Bagaimana lima organisasi terdepan memakai Claude untuk transformasi bisnis. Seb
 > > Pharmaceutical development moves at the speed of documentation—and for Novo Nordisk, creator of Ozempic, that documentation was a critical bottleneck. Clinical study reports can run 300 pages, and staff writers averaged just 2.3 reports annually. Each day of delay costs up to $15 million in potential revenue. More importantly, patients with chronic conditions wait longer for treatments that could transform their lives.
 
 ---
-*Sumber resmi: <https://www.anthropic.com/news/enterprise-ai-transformation>*
+*Sumber resmi: <https://claude.com/blog/driving-ai-transformation-with-claude>*
+
+<!-- Link diperbarui 2026-06-18: migrasi www.anthropic.com → claude.com (URL lama 404, diganti ke URL resmi hidup). -->

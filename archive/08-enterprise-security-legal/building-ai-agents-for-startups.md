@@ -5,7 +5,7 @@
 | Kategori | Enterprise, Security & Legal |
 | Jenis Sumber | Blog (claude.com / anthropic.com/news) |
 | Tanggal Publikasi | 2025-11-03 |
-| Sumber (Source) | <https://www.anthropic.com/news/building-ai-agents-startups> |
+| Sumber (Source) | <https://claude.com/blog/building-ai-agents-for-startups> |
 | File Mentah | `_raw/building-ai-agents-for-startups.txt` |
 
 ## Ringkasan (Bahasa Indonesia)
@@ -23,4 +23,6 @@ Untuk startup yang terbatas sumber daya, agen AI menangani proses kompleks secar
 > > This article explores how startups are deploying AI agents to reclaim founder time, access expert-level capabilities, and maintain quality while moving at startup speed.
 
 ---
-*Sumber resmi: <https://www.anthropic.com/news/building-ai-agents-startups>*
+*Sumber resmi: <https://claude.com/blog/building-ai-agents-for-startups>*
+
+<!-- Link diperbarui 2026-06-18: migrasi www.anthropic.com → claude.com (URL lama 404, diganti ke URL resmi hidup). -->
